@@ -1,0 +1,876 @@
+{
+  "109": {
+    "nameKey": "Harrogath",
+    "layer": 79,
+    "drlgType": 2,
+    "levelType": 29,
+    "waypoint": 30,
+    "exits": [],
+    "tilesets": [
+      "Expansion/town/blacksmith.dt1",
+      "Expansion/town/ground.dt1",
+      "Expansion/town/keepwall.dt1",
+      "Expansion/town/otherwalls.dt1",
+      "Expansion/town/shrine.dt1",
+      "Expansion/town/walls.dt1",
+      "Expansion/siege/shrub.dt1",
+      "Expansion/town/collision.dt1",
+      "Expansion/siege/path.dt1",
+      "Expansion/town/tent.dt1",
+      "Expansion/siege/snow.dt1",
+      "Expansion/siege/trees.dt1",
+      "Expansion/Town/Buildingses.dt1",
+      "Expansion/Siege/fence.dt1",
+      "Expansion/Town/waypt.dt1",
+      "Expansion/Town/maingate.dt1",
+      "Expansion/Town/clutter.dt1",
+      "Expansion/Town/trees.dt1",
+      "Expansion/Siege/rockcliff.dt1",
+      "Expansion/Siege/rockclifffloor.dt1"
+    ],
+    "presets": [
+      {
+        "id": 863,
+        "dt1Mask": 1048575,
+        "files": [
+          "Expansion/Town/townWest.ds1"
+        ]
+      }
+    ]
+  },
+  "110": {
+    "nameKey": "Bloody Foothills",
+    "layer": 79,
+    "drlgType": 3,
+    "levelType": 30,
+    "waypoint": null,
+    "exits": [],
+    "tilesets": [
+      "Expansion/Siege/ascendors.dt1",
+      "Expansion/Siege/camp.dt1",
+      "Expansion/Siege/fence.dt1",
+      "Expansion/Siege/ground.dt1",
+      "Expansion/Siege/rockcliff.dt1",
+      "Expansion/Siege/rockclifffloor.dt1",
+      "Expansion/Siege/rocks.dt1",
+      "Expansion/Siege/shrub.dt1",
+      "Expansion/Siege/spike.dt1",
+      "Expansion/Siege/trench.dt1",
+      "Expansion/Siege/trees.dt1"
+    ],
+    "presets": []
+  },
+  "111": {
+    "nameKey": "Rigid Highlands",
+    "layer": 79,
+    "drlgType": 3,
+    "levelType": 31,
+    "waypoint": 31,
+    "exits": [],
+    "tilesets": [
+      "Expansion/Siege/Ground.dt1",
+      "Expansion/Siege/fence.dt1",
+      "Expansion/Siege/cliff.dt1",
+      "Expansion/Siege/fortified.dt1",
+      "Expansion/Siege/snow.dt1",
+      "Expansion/Siege/trees.dt1",
+      "Expansion/Siege/special.dt1",
+      "Expansion/Siege/trench.dt1",
+      "Expansion/Siege/building.dt1",
+      "Expansion/town/waypt.dt1",
+      "Expansion/Siege/pinetree.dt1",
+      "Expansion/Siege/battle.dt1",
+      "Expansion/Siege/barricade.dt1",
+      "Expansion/Siege/rockclifffloor.dt1",
+      "Expansion/Siege/camp.dt1",
+      "Expansion/Siege/rockcliff.dt1",
+      "Expansion/Siege/ascendors.dt1",
+      "Expansion/Siege/spike.dt1",
+      "Expansion/Town/collision.dt1",
+      "Expansion/Siege/shrub.dt1",
+      "Expansion/Siege/rocks.dt1",
+      "Expansion/Wildtemple/Entrance.dt1",
+      "Expansion/MountainTop/floor.dt1",
+      "Expansion/MountainTop/Entrance.dt1",
+      "Expansion/MountainTop/Columns.dt1",
+      "Expansion/IceCave/Exterior.dt1",
+      "Expansion/IceCave/Warps.dt1",
+      "Expansion/Ruins/Walls.dt1",
+      "Expansion/Ruins/Furnish.dt1",
+      "Expansion/Siege/pens.dt1",
+      "Expansion/Siege/hellgate.dt1"
+    ],
+    "presets": []
+  },
+  "112": {
+    "nameKey": "Arreat Plateau",
+    "layer": 79,
+    "drlgType": 3,
+    "levelType": 31,
+    "waypoint": 32,
+    "exits": [
+      {
+        "slot": 2,
+        "target": 113,
+        "warp": 71
+      }
+    ],
+    "tilesets": [
+      "Expansion/Siege/Ground.dt1",
+      "Expansion/Siege/fence.dt1",
+      "Expansion/Siege/cliff.dt1",
+      "Expansion/Siege/fortified.dt1",
+      "Expansion/Siege/snow.dt1",
+      "Expansion/Siege/trees.dt1",
+      "Expansion/Siege/special.dt1",
+      "Expansion/Siege/trench.dt1",
+      "Expansion/Siege/building.dt1",
+      "Expansion/town/waypt.dt1",
+      "Expansion/Siege/pinetree.dt1",
+      "Expansion/Siege/battle.dt1",
+      "Expansion/Siege/barricade.dt1",
+      "Expansion/Siege/rockclifffloor.dt1",
+      "Expansion/Siege/camp.dt1",
+      "Expansion/Siege/rockcliff.dt1",
+      "Expansion/Siege/ascendors.dt1",
+      "Expansion/Siege/spike.dt1",
+      "Expansion/Town/collision.dt1",
+      "Expansion/Siege/shrub.dt1",
+      "Expansion/Siege/rocks.dt1",
+      "Expansion/Wildtemple/Entrance.dt1",
+      "Expansion/MountainTop/floor.dt1",
+      "Expansion/MountainTop/Entrance.dt1",
+      "Expansion/MountainTop/Columns.dt1",
+      "Expansion/IceCave/Exterior.dt1",
+      "Expansion/IceCave/Warps.dt1",
+      "Expansion/Ruins/Walls.dt1",
+      "Expansion/Ruins/Furnish.dt1",
+      "Expansion/Siege/pens.dt1",
+      "Expansion/Siege/hellgate.dt1"
+    ],
+    "presets": []
+  },
+  "113": {
+    "nameKey": "Crystalized Cavern Level 1",
+    "layer": 80,
+    "drlgType": 1,
+    "levelType": 33,
+    "waypoint": 33,
+    "exits": [
+      {
+        "slot": 0,
+        "target": 112,
+        "warp": 73
+      },
+      {
+        "slot": 1,
+        "target": 115,
+        "warp": 74
+      },
+      {
+        "slot": 2,
+        "target": 114,
+        "warp": 75
+      }
+    ],
+    "tilesets": [
+      "Expansion/icecave/interior.dt1"
+    ],
+    "presets": [],
+    "maze": {
+      "Rooms": 10,
+      "Rooms(N)": 10,
+      "Rooms(H)": 10,
+      "SizeX": 16,
+      "SizeY": 16,
+      "Merge": 500
+    }
+  },
+  "114": {
+    "nameKey": "Cellar of Pity",
+    "layer": 81,
+    "drlgType": 1,
+    "levelType": 33,
+    "waypoint": null,
+    "exits": [
+      {
+        "slot": 0,
+        "target": 113,
+        "warp": 73
+      }
+    ],
+    "tilesets": [
+      "Expansion/icecave/interior.dt1"
+    ],
+    "presets": [],
+    "maze": {
+      "Rooms": 1,
+      "Rooms(N)": 1,
+      "Rooms(H)": 1,
+      "SizeX": 64,
+      "SizeY": 64,
+      "Merge": 500
+    }
+  },
+  "115": {
+    "nameKey": "Crystalized Cavern Level 2",
+    "layer": 82,
+    "drlgType": 1,
+    "levelType": 33,
+    "waypoint": 34,
+    "exits": [
+      {
+        "slot": 0,
+        "target": 113,
+        "warp": 73
+      },
+      {
+        "slot": 1,
+        "target": 117,
+        "warp": 74
+      },
+      {
+        "slot": 2,
+        "target": 116,
+        "warp": 75
+      }
+    ],
+    "tilesets": [
+      "Expansion/icecave/interior.dt1"
+    ],
+    "presets": [],
+    "maze": {
+      "Rooms": 10,
+      "Rooms(N)": 10,
+      "Rooms(H)": 10,
+      "SizeX": 16,
+      "SizeY": 16,
+      "Merge": 500
+    }
+  },
+  "116": {
+    "nameKey": "Echo Chamber",
+    "layer": 83,
+    "drlgType": 1,
+    "levelType": 33,
+    "waypoint": null,
+    "exits": [
+      {
+        "slot": 0,
+        "target": 115,
+        "warp": 73
+      }
+    ],
+    "tilesets": [
+      "Expansion/icecave/interior.dt1"
+    ],
+    "presets": [],
+    "maze": {
+      "Rooms": 1,
+      "Rooms(N)": 1,
+      "Rooms(H)": 1,
+      "SizeX": 32,
+      "SizeY": 32,
+      "Merge": 500
+    }
+  },
+  "117": {
+    "nameKey": "Tundra Wastelands",
+    "layer": 84,
+    "drlgType": 3,
+    "levelType": 31,
+    "waypoint": 36,
+    "exits": [
+      {
+        "slot": 0,
+        "target": 115,
+        "warp": 72
+      },
+      {
+        "slot": 2,
+        "target": 118,
+        "warp": 71
+      }
+    ],
+    "tilesets": [
+      "Expansion/Siege/Ground.dt1",
+      "Expansion/Siege/fence.dt1",
+      "Expansion/Siege/cliff.dt1",
+      "Expansion/Siege/fortified.dt1",
+      "Expansion/Siege/snow.dt1",
+      "Expansion/Siege/trees.dt1",
+      "Expansion/Siege/special.dt1",
+      "Expansion/Siege/trench.dt1",
+      "Expansion/Siege/building.dt1",
+      "Expansion/town/waypt.dt1",
+      "Expansion/Siege/pinetree.dt1",
+      "Expansion/Siege/battle.dt1",
+      "Expansion/Siege/barricade.dt1",
+      "Expansion/Siege/rockclifffloor.dt1",
+      "Expansion/Siege/camp.dt1",
+      "Expansion/Siege/rockcliff.dt1",
+      "Expansion/Siege/ascendors.dt1",
+      "Expansion/Siege/spike.dt1",
+      "Expansion/Town/collision.dt1",
+      "Expansion/Siege/shrub.dt1",
+      "Expansion/Siege/rocks.dt1",
+      "Expansion/Wildtemple/Entrance.dt1",
+      "Expansion/MountainTop/floor.dt1",
+      "Expansion/MountainTop/Entrance.dt1",
+      "Expansion/MountainTop/Columns.dt1",
+      "Expansion/IceCave/Exterior.dt1",
+      "Expansion/IceCave/Warps.dt1",
+      "Expansion/Ruins/Walls.dt1",
+      "Expansion/Ruins/Furnish.dt1",
+      "Expansion/Siege/pens.dt1",
+      "Expansion/Siege/hellgate.dt1"
+    ],
+    "presets": []
+  },
+  "118": {
+    "nameKey": "Glacial Caves Level 1",
+    "layer": 85,
+    "drlgType": 1,
+    "levelType": 33,
+    "waypoint": 37,
+    "exits": [
+      {
+        "slot": 0,
+        "target": 117,
+        "warp": 73
+      },
+      {
+        "slot": 1,
+        "target": 120,
+        "warp": 74
+      },
+      {
+        "slot": 2,
+        "target": 119,
+        "warp": 75
+      }
+    ],
+    "tilesets": [
+      "Expansion/icecave/interior.dt1"
+    ],
+    "presets": [],
+    "maze": {
+      "Rooms": 15,
+      "Rooms(N)": 15,
+      "Rooms(H)": 15,
+      "SizeX": 16,
+      "SizeY": 16,
+      "Merge": 500
+    }
+  },
+  "119": {
+    "nameKey": "Glacial Caves Level 2",
+    "layer": 86,
+    "drlgType": 1,
+    "levelType": 33,
+    "waypoint": null,
+    "exits": [
+      {
+        "slot": 0,
+        "target": 118,
+        "warp": 73
+      }
+    ],
+    "tilesets": [
+      "Expansion/icecave/interior.dt1"
+    ],
+    "presets": [],
+    "maze": {
+      "Rooms": 1,
+      "Rooms(N)": 1,
+      "Rooms(H)": 1,
+      "SizeX": 32,
+      "SizeY": 32,
+      "Merge": 500
+    }
+  },
+  "120": {
+    "nameKey": "Rocky Summit",
+    "layer": 87,
+    "drlgType": 2,
+    "levelType": 31,
+    "waypoint": null,
+    "exits": [
+      {
+        "slot": 0,
+        "target": 118,
+        "warp": 79
+      },
+      {
+        "slot": 1,
+        "target": 128,
+        "warp": 80
+      }
+    ],
+    "tilesets": [
+      "Expansion/Siege/Ground.dt1",
+      "Expansion/Siege/fence.dt1",
+      "Expansion/Siege/cliff.dt1",
+      "Expansion/Siege/fortified.dt1",
+      "Expansion/Siege/snow.dt1",
+      "Expansion/Siege/trees.dt1",
+      "Expansion/Siege/special.dt1",
+      "Expansion/Siege/trench.dt1",
+      "Expansion/Siege/building.dt1",
+      "Expansion/town/waypt.dt1",
+      "Expansion/Siege/pinetree.dt1",
+      "Expansion/Siege/battle.dt1",
+      "Expansion/Siege/barricade.dt1",
+      "Expansion/Siege/rockclifffloor.dt1",
+      "Expansion/Siege/camp.dt1",
+      "Expansion/Siege/rockcliff.dt1",
+      "Expansion/Siege/ascendors.dt1",
+      "Expansion/Siege/spike.dt1",
+      "Expansion/Town/collision.dt1",
+      "Expansion/Siege/shrub.dt1",
+      "Expansion/Siege/rocks.dt1",
+      "Expansion/Wildtemple/Entrance.dt1",
+      "Expansion/MountainTop/floor.dt1",
+      "Expansion/MountainTop/Entrance.dt1",
+      "Expansion/MountainTop/Columns.dt1",
+      "Expansion/IceCave/Exterior.dt1",
+      "Expansion/IceCave/Warps.dt1",
+      "Expansion/Ruins/Walls.dt1",
+      "Expansion/Ruins/Furnish.dt1",
+      "Expansion/Siege/pens.dt1",
+      "Expansion/Siege/hellgate.dt1"
+    ],
+    "presets": [
+      {
+        "id": 1089,
+        "dt1Mask": 29360148,
+        "files": [
+          "Expansion/mountaintop/MtnTop.ds1"
+        ]
+      }
+    ]
+  },
+  "121": {
+    "nameKey": "Nihlathaks Temple",
+    "layer": 88,
+    "drlgType": 2,
+    "levelType": 31,
+    "waypoint": null,
+    "exits": [
+      {
+        "slot": 1,
+        "target": 122,
+        "warp": 76
+      }
+    ],
+    "tilesets": [
+      "Expansion/Siege/Ground.dt1",
+      "Expansion/Siege/fence.dt1",
+      "Expansion/Siege/cliff.dt1",
+      "Expansion/Siege/fortified.dt1",
+      "Expansion/Siege/snow.dt1",
+      "Expansion/Siege/trees.dt1",
+      "Expansion/Siege/special.dt1",
+      "Expansion/Siege/trench.dt1",
+      "Expansion/Siege/building.dt1",
+      "Expansion/town/waypt.dt1",
+      "Expansion/Siege/pinetree.dt1",
+      "Expansion/Siege/battle.dt1",
+      "Expansion/Siege/barricade.dt1",
+      "Expansion/Siege/rockclifffloor.dt1",
+      "Expansion/Siege/camp.dt1",
+      "Expansion/Siege/rockcliff.dt1",
+      "Expansion/Siege/ascendors.dt1",
+      "Expansion/Siege/spike.dt1",
+      "Expansion/Town/collision.dt1",
+      "Expansion/Siege/shrub.dt1",
+      "Expansion/Siege/rocks.dt1",
+      "Expansion/Wildtemple/Entrance.dt1",
+      "Expansion/MountainTop/floor.dt1",
+      "Expansion/MountainTop/Entrance.dt1",
+      "Expansion/MountainTop/Columns.dt1",
+      "Expansion/IceCave/Exterior.dt1",
+      "Expansion/IceCave/Warps.dt1",
+      "Expansion/Ruins/Walls.dt1",
+      "Expansion/Ruins/Furnish.dt1",
+      "Expansion/Siege/pens.dt1",
+      "Expansion/Siege/hellgate.dt1"
+    ],
+    "presets": [
+      {
+        "id": 1088,
+        "dt1Mask": 3711029,
+        "files": [
+          "Expansion/wildtemple/tempEnter.ds1"
+        ]
+      }
+    ]
+  },
+  "122": {
+    "nameKey": "Halls of Anguish",
+    "layer": 89,
+    "drlgType": 1,
+    "levelType": 32,
+    "waypoint": null,
+    "exits": [
+      {
+        "slot": 0,
+        "target": 121,
+        "warp": 78
+      },
+      {
+        "slot": 1,
+        "target": 123,
+        "warp": 77
+      }
+    ],
+    "tilesets": [
+      "Expansion/wildtemple/interior.dt1"
+    ],
+    "presets": [],
+    "maze": {
+      "Rooms": 4,
+      "Rooms(N)": 4,
+      "Rooms(H)": 4,
+      "SizeX": 40,
+      "SizeY": 40,
+      "Merge": 500
+    }
+  },
+  "123": {
+    "nameKey": "Halls of Death's Calling",
+    "layer": 90,
+    "drlgType": 1,
+    "levelType": 32,
+    "waypoint": 35,
+    "exits": [
+      {
+        "slot": 0,
+        "target": 122,
+        "warp": 78
+      },
+      {
+        "slot": 1,
+        "target": 124,
+        "warp": 77
+      }
+    ],
+    "tilesets": [
+      "Expansion/wildtemple/interior.dt1"
+    ],
+    "presets": [],
+    "maze": {
+      "Rooms": 4,
+      "Rooms(N)": 4,
+      "Rooms(H)": 4,
+      "SizeX": 40,
+      "SizeY": 40,
+      "Merge": 500
+    }
+  },
+  "124": {
+    "nameKey": "Halls of Vaught",
+    "layer": 91,
+    "drlgType": 2,
+    "levelType": 32,
+    "waypoint": null,
+    "exits": [
+      {
+        "slot": 0,
+        "target": 123,
+        "warp": 78
+      }
+    ],
+    "tilesets": [
+      "Expansion/wildtemple/interior.dt1"
+    ],
+    "presets": [
+      {
+        "id": 864,
+        "dt1Mask": 1,
+        "files": [
+          "Expansion/wildtemple/NihlE.ds1",
+          "Expansion/wildtemple/NihlN.ds1",
+          "Expansion/wildtemple/NihlS.ds1",
+          "Expansion/wildtemple/NihlW.ds1"
+        ]
+      }
+    ]
+  },
+  "125": {
+    "nameKey": "Hell1",
+    "layer": 92,
+    "drlgType": 1,
+    "levelType": 35,
+    "waypoint": null,
+    "exits": [],
+    "tilesets": [
+      "Act4/Lava/Floor.dt1",
+      "Act4/Lava/Walls.dt1",
+      "Act4/Diab/Floor.dt1",
+      "Act4/Diab/Walls.dt1",
+      "Act4/Diab/Bridge.dt1",
+      "Act4/Lava/Extwalls.dt1",
+      "Act4/Lava/Intwalls.dt1",
+      "Act4/Lava/Floornew.dt1",
+      "Act4/Lava/Rocks.dt1",
+      "Act4/Lava/Specials.dt1",
+      "Act4/Mesa/Surf_Wall.dt1",
+      "Act4/Expansion/Specials.dt1"
+    ],
+    "presets": [],
+    "maze": {
+      "Rooms": 3,
+      "Rooms(N)": 3,
+      "Rooms(H)": 3,
+      "SizeX": 24,
+      "SizeY": 24,
+      "Merge": 500
+    }
+  },
+  "126": {
+    "nameKey": "Hell2",
+    "layer": 93,
+    "drlgType": 1,
+    "levelType": 35,
+    "waypoint": null,
+    "exits": [],
+    "tilesets": [
+      "Act4/Lava/Floor.dt1",
+      "Act4/Lava/Walls.dt1",
+      "Act4/Diab/Floor.dt1",
+      "Act4/Diab/Walls.dt1",
+      "Act4/Diab/Bridge.dt1",
+      "Act4/Lava/Extwalls.dt1",
+      "Act4/Lava/Intwalls.dt1",
+      "Act4/Lava/Floornew.dt1",
+      "Act4/Lava/Rocks.dt1",
+      "Act4/Lava/Specials.dt1",
+      "Act4/Mesa/Surf_Wall.dt1",
+      "Act4/Expansion/Specials.dt1"
+    ],
+    "presets": [],
+    "maze": {
+      "Rooms": 3,
+      "Rooms(N)": 3,
+      "Rooms(H)": 3,
+      "SizeX": 24,
+      "SizeY": 24,
+      "Merge": 500
+    }
+  },
+  "127": {
+    "nameKey": "Hell3",
+    "layer": 94,
+    "drlgType": 1,
+    "levelType": 35,
+    "waypoint": null,
+    "exits": [],
+    "tilesets": [
+      "Act4/Lava/Floor.dt1",
+      "Act4/Lava/Walls.dt1",
+      "Act4/Diab/Floor.dt1",
+      "Act4/Diab/Walls.dt1",
+      "Act4/Diab/Bridge.dt1",
+      "Act4/Lava/Extwalls.dt1",
+      "Act4/Lava/Intwalls.dt1",
+      "Act4/Lava/Floornew.dt1",
+      "Act4/Lava/Rocks.dt1",
+      "Act4/Lava/Specials.dt1",
+      "Act4/Mesa/Surf_Wall.dt1",
+      "Act4/Expansion/Specials.dt1"
+    ],
+    "presets": [],
+    "maze": {
+      "Rooms": 3,
+      "Rooms(N)": 3,
+      "Rooms(H)": 3,
+      "SizeX": 24,
+      "SizeY": 24,
+      "Merge": 500
+    }
+  },
+  "128": {
+    "nameKey": "The Worldstone Keep Level 1",
+    "layer": 95,
+    "drlgType": 1,
+    "levelType": 34,
+    "waypoint": null,
+    "exits": [
+      {
+        "slot": 0,
+        "target": 120,
+        "warp": 81
+      },
+      {
+        "slot": 1,
+        "target": 129,
+        "warp": 82
+      }
+    ],
+    "tilesets": [
+      "Expansion/baallair/walls.dt1",
+      "Expansion/baallair/floor.dt1",
+      "Expansion/baallair/underwall.dt1",
+      "Expansion/baallair/underflr.dt1",
+      "Expansion/baallair/worldstone.dt1",
+      "Expansion/baallair/throne.dt1"
+    ],
+    "presets": [],
+    "maze": {
+      "Rooms": 9,
+      "Rooms(N)": 9,
+      "Rooms(H)": 9,
+      "SizeX": 16,
+      "SizeY": 16,
+      "Merge": 500
+    }
+  },
+  "129": {
+    "nameKey": "The Worldstone Keep Level 2",
+    "layer": 96,
+    "drlgType": 1,
+    "levelType": 34,
+    "waypoint": 38,
+    "exits": [
+      {
+        "slot": 0,
+        "target": 128,
+        "warp": 81
+      },
+      {
+        "slot": 1,
+        "target": 130,
+        "warp": 82
+      }
+    ],
+    "tilesets": [
+      "Expansion/baallair/walls.dt1",
+      "Expansion/baallair/floor.dt1",
+      "Expansion/baallair/underwall.dt1",
+      "Expansion/baallair/underflr.dt1",
+      "Expansion/baallair/worldstone.dt1",
+      "Expansion/baallair/throne.dt1"
+    ],
+    "presets": [],
+    "maze": {
+      "Rooms": 9,
+      "Rooms(N)": 9,
+      "Rooms(H)": 9,
+      "SizeX": 16,
+      "SizeY": 16,
+      "Merge": 500
+    }
+  },
+  "130": {
+    "nameKey": "The Worldstone Keep Level 3",
+    "layer": 97,
+    "drlgType": 1,
+    "levelType": 34,
+    "waypoint": null,
+    "exits": [
+      {
+        "slot": 0,
+        "target": 129,
+        "warp": 81
+      },
+      {
+        "slot": 1,
+        "target": 131,
+        "warp": 82
+      }
+    ],
+    "tilesets": [
+      "Expansion/baallair/walls.dt1",
+      "Expansion/baallair/floor.dt1",
+      "Expansion/baallair/underwall.dt1",
+      "Expansion/baallair/underflr.dt1",
+      "Expansion/baallair/worldstone.dt1",
+      "Expansion/baallair/throne.dt1"
+    ],
+    "presets": [],
+    "maze": {
+      "Rooms": 9,
+      "Rooms(N)": 9,
+      "Rooms(H)": 9,
+      "SizeX": 16,
+      "SizeY": 16,
+      "Merge": 500
+    }
+  },
+  "131": {
+    "nameKey": "Throne of Destruction",
+    "layer": 98,
+    "drlgType": 2,
+    "levelType": 34,
+    "waypoint": null,
+    "exits": [
+      {
+        "slot": 0,
+        "target": 130,
+        "warp": 81
+      },
+      {
+        "slot": 1,
+        "target": 132,
+        "warp": 82
+      }
+    ],
+    "tilesets": [
+      "Expansion/baallair/walls.dt1",
+      "Expansion/baallair/floor.dt1",
+      "Expansion/baallair/underwall.dt1",
+      "Expansion/baallair/underflr.dt1",
+      "Expansion/baallair/worldstone.dt1",
+      "Expansion/baallair/throne.dt1"
+    ],
+    "presets": [
+      {
+        "id": 1086,
+        "dt1Mask": 44,
+        "files": [
+          "Expansion/baalLair/wthrone.ds1"
+        ]
+      }
+    ]
+  },
+  "132": {
+    "nameKey": "The Worldstone Chamber",
+    "layer": 99,
+    "drlgType": 2,
+    "levelType": 34,
+    "waypoint": null,
+    "exits": [
+      {
+        "slot": 0,
+        "target": 131,
+        "warp": 81
+      }
+    ],
+    "tilesets": [
+      "Expansion/baallair/walls.dt1",
+      "Expansion/baallair/floor.dt1",
+      "Expansion/baallair/underwall.dt1",
+      "Expansion/baallair/underflr.dt1",
+      "Expansion/baallair/worldstone.dt1",
+      "Expansion/baallair/throne.dt1"
+    ],
+    "presets": [
+      {
+        "id": 1087,
+        "dt1Mask": 60,
+        "files": [
+          "Expansion/baalLair/wstone01.ds1"
+        ]
+      }
+    ],
+    "maze": {
+      "Rooms": 9,
+      "Rooms(N)": 9,
+      "Rooms(H)": 9,
+      "SizeX": 16,
+      "SizeY": 16,
+      "Merge": 500
+    }
+  }
+}

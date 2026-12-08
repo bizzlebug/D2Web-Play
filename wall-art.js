@@ -1,0 +1,20 @@
+/* Actual DT1 masonry wall faces. Unsupported composite themes return false. */
+const ORIGINAL_WALL_ART={"crypt":{"left":[{"src":"assets/walls/crypt-0.png","width":128,"height":224,"x":0,"y":-224,"orientation":1},{"src":"assets/walls/crypt-1.png","width":128,"height":224,"x":0,"y":-224,"orientation":1},{"src":"assets/walls/crypt-6.png","width":128,"height":224,"x":0,"y":-224,"orientation":1},{"src":"assets/walls/crypt-7.png","width":128,"height":224,"x":0,"y":-224,"orientation":1}],"right":[{"src":"assets/walls/crypt-2.png","width":128,"height":224,"x":32,"y":-224,"orientation":2},{"src":"assets/walls/crypt-3.png","width":128,"height":224,"x":32,"y":-224,"orientation":2},{"src":"assets/walls/crypt-4.png","width":128,"height":224,"x":32,"y":-224,"orientation":2},{"src":"assets/walls/crypt-5.png","width":128,"height":224,"x":32,"y":-224,"orientation":2}]},"jail":{"left":[{"src":"assets/walls/jail-2.png","width":128,"height":224,"x":0,"y":-224,"orientation":1},{"src":"assets/walls/jail-5.png","width":128,"height":224,"x":0,"y":-224,"orientation":1},{"src":"assets/walls/jail-6.png","width":128,"height":224,"x":0,"y":-224,"orientation":1},{"src":"assets/walls/jail-23.png","width":128,"height":224,"x":0,"y":-224,"orientation":1}],"right":[{"src":"assets/walls/jail-1.png","width":128,"height":224,"x":32,"y":-224,"orientation":2},{"src":"assets/walls/jail-3.png","width":128,"height":224,"x":32,"y":-224,"orientation":2},{"src":"assets/walls/jail-4.png","width":128,"height":224,"x":32,"y":-224,"orientation":2},{"src":"assets/walls/jail-22.png","width":128,"height":224,"x":32,"y":-224,"orientation":2}]},"catacomb":{"left":[{"src":"assets/walls/catacomb-43.png","width":128,"height":224,"x":0,"y":-224,"orientation":1},{"src":"assets/walls/catacomb-46.png","width":128,"height":224,"x":0,"y":-224,"orientation":1},{"src":"assets/walls/catacomb-48.png","width":128,"height":224,"x":0,"y":-224,"orientation":1},{"src":"assets/walls/catacomb-49.png","width":128,"height":224,"x":0,"y":-224,"orientation":1},{"src":"assets/walls/catacomb-51.png","width":128,"height":224,"x":0,"y":-224,"orientation":1}],"right":[{"src":"assets/walls/catacomb-42.png","width":128,"height":224,"x":32,"y":-224,"orientation":2},{"src":"assets/walls/catacomb-44.png","width":128,"height":224,"x":32,"y":-224,"orientation":2},{"src":"assets/walls/catacomb-45.png","width":128,"height":224,"x":32,"y":-224,"orientation":2},{"src":"assets/walls/catacomb-47.png","width":128,"height":224,"x":32,"y":-224,"orientation":2},{"src":"assets/walls/catacomb-50.png","width":128,"height":224,"x":32,"y":-224,"orientation":2}]}};
+
+const ORIGINAL_WALL_IMAGES=new Map();
+function originalWallArt(areaId,face,seed=0){
+ const theme=['crypt','mausoleum','tower1','tower2','tower3','tower4','tower5'].includes(areaId)?'crypt':['barracks','jail1','jail2','jail3','cathedral'].includes(areaId)?'jail':['cat1','cat2','cat3','cat4'].includes(areaId)?'catacomb':null;
+ const list=ORIGINAL_WALL_ART[theme]?.[face];if(!list)return null;let n=Number(seed)||0;n=n>=0&&n<1?n:((Math.imul(n|0,1664525)+1013904223)>>>0)/4294967296;return list[Math.min(list.length-1,Math.floor(n*list.length))];
+}
+// exposedX/Y mean open neighbor at (+1,0)/(0,+1). Only front-facing boundary edges are drawn.
+// Original wall coordinates attach to rear edges; translate by (80,40) / (-80,40) onto the matching front edge.
+function drawOriginalWall(ctx,x,y,areaId,exposedX,exposedY,seed=0){
+ if(typeof Image==='undefined')return false;
+ if(!originalWallArt(areaId,'left',seed))return false;
+ const requested=[];if(exposedY)requested.push(['right',-80]);if(exposedX)requested.push(['left',80]);
+ const prepared=requested.map(([face,dx])=>{const art=originalWallArt(areaId,face,seed);let img=ORIGINAL_WALL_IMAGES.get(art.src);if(!img){img=new Image();img.src=art.src;ORIGINAL_WALL_IMAGES.set(art.src,img)}return{art,img,dx}});
+ if(prepared.some(o=>!o.img.complete||!o.img.naturalWidth))return false;
+ const scale=(typeof TILE==='number'?TILE:24)/80;
+ for(const {art,img,dx} of prepared)ctx.drawImage(img,x+(art.x-80+dx)*scale,y+(art.y+80+40)*scale,art.width*scale,art.height*scale);
+ return true;
+}

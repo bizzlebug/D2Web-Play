@@ -1,0 +1,1 @@
+const ORIGINAL_WHIRLWIND_OVERLAY={"src":"assets/barbarian/whirlwind-overlay.png","frames":8,"cell":128,"anchorX":63,"anchorY":84,"source":"data/global/overlays/BAWhirlwind01.dcc","sha256":"6a1eb69bf3753939d2c513eb458429c51c95271affab8456a2cb2479ab244ea9"};

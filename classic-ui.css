@@ -1,0 +1,170 @@
+/* Original DC6 bitmaps retain their proportions; controls sit inside the art. */
+.hud.original-hud{width:min(1200px,100vw);height:auto;aspect-ratio:800/104;container-type:size;display:block;padding:0;border:0;background:url('assets/ui/hud-original.png') center/100% 100% no-repeat;image-rendering:pixelated;isolation:isolate}
+.original-hud .orb{position:absolute;top:10.577%;width:10%;height:76.923%;border:0;box-shadow:none;border-radius:50%;background:#090908;display:flex;align-items:center;justify-content:center;color:#fff;font:1.3cqw Georgia;text-shadow:1px 1px 2px #000;z-index:1;white-space:nowrap}
+.original-hud .orb:before{content:'';position:absolute;inset:0;z-index:-1;background:center/100% 100%;clip-path:inset(calc(100% - var(--fill,100%)) 0 0)}
+.original-hud .orb.life{left:3.625%}.original-hud .orb.mana{left:86.125%}.original-hud .life:before{background-image:url('assets/ui/orb-life.png')}.original-hud .mana:before{background-image:url('assets/ui/orb-mana.png')}
+.orb-glass{position:absolute;pointer-events:none;z-index:2;image-rendering:pixelated}.life-glass{left:3.5%;top:10.577%;width:10.25%;height:84.615%}.mana-glass{left:86.25%;top:6.731%;width:10.25%;height:84.615%}
+.original-hud .action-icon{position:absolute;top:53.846%;width:6%;height:46.154%;min-height:0;padding:0;margin:0;border:1px solid #756b50;background:#111;box-shadow:inset 0 0 4px #000;display:grid;place-items:center}.original-hud #attack{left:14.625%}.original-hud #cast{left:79.375%}.action-icon .original-skill-icon{width:100%;height:100%}.action-icon kbd{position:absolute;right:2px;bottom:0;color:white;background:#080808b0;font:1.4cqw Georgia}.attack-action{font-size:3.5cqw;color:#c2bda6}
+.original-hud #hud-potions{position:absolute;left:52.875%;top:62.5%;width:15%;height:29.8%}.original-hud .potion-belt{height:100%;gap:1.25%;justify-content:flex-start}.original-hud .potion-slot{width:24%!important;height:100%!important;min-height:0!important;padding:0!important;border:0!important;background:transparent!important;box-shadow:none}.original-hud .potion-slot .potion-art{height:95%;width:68%;margin:0}.original-hud .potion-slot kbd{font-size:1.2cqw;top:0;left:0}.original-hud .empty-vial{display:none}
+.original-hud .xp{position:absolute;left:31.875%;top:60.577%;width:15.25%;height:5.769%;margin:0;background:#080807}.original-hud .xp span{background:#b4a579}.original-hud .stamina{position:absolute;left:34.125%;top:74.038%;width:13%;height:16.346%;margin:0;background:#090a07}.original-hud .stamina span{background:#9c8b50}
+.original-hud #use,.original-hud #hud-character,.original-hud #hud-skills{position:absolute;top:64%;height:26%;width:3.5%;padding:0;margin:0;background:transparent;border:0;color:#bbb3a0;font:2.2cqw Georgia}.original-hud #hud-character{left:25.9%}.original-hud #hud-skills{left:70.5%}.original-hud #use{left:48.5%;font-size:1.4cqw}
+.hud-info{position:absolute;bottom:103%;left:18%;right:18%;text-align:center;font:12px Georgia;color:#d2c5a0;text-shadow:1px 2px #000}.hud-info #pointnotice{display:block;font-size:11px;color:#afa58b}.controls{bottom:175px;opacity:.65}#nearby{bottom:170px}
+.skill-picker{position:absolute;bottom:min(162px,14vw);max-width:min(620px,94vw);max-height:65vh;overflow:auto;padding:14px;background:#171715 url('assets/ui/stone-texture.png');border:3px ridge #94876a;box-shadow:0 5px 25px #000;z-index:30;color:#ded1aa}.skill-picker.right{right:max(12px,calc((100vw - 1200px)/2 + 150px))}.skill-picker.left{left:max(12px,calc((100vw - 1200px)/2 + 150px))}.picker-heading{font-size:18px}.picker-heading button{float:right;padding:0 7px;margin:0}.skill-picker p{font-size:14px;margin:10px 0}.picker-icons{display:flex;flex-wrap:wrap;gap:6px}.picker-icons button{position:relative;width:76px;min-height:84px;padding:4px;border:1px solid #837857;background:#11120f;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-transform:none;letter-spacing:0}.picker-icons button:hover,.picker-icons button:focus-visible{outline:2px solid #d9bb77}.picker-icons small{font:12px Georgia;margin-top:5px}.picker-icons kbd{position:absolute;top:33px;right:4px;background:#000b;color:#fff;font:13px Georgia}.picker-icons .attack-action{display:block;font-size:36px;height:48px}
+.d2-sheet.original-inventory,.d2-sheet.original-character{position:relative;container-type:inline-size;width:480px;max-width:96vw;padding:0;border:0;border-radius:0;background:#151614;max-height:calc(100vh - 175px);overflow:auto;box-shadow:0 10px 35px #000b;image-rendering:pixelated}
+.original-inventory:before{content:'';position:absolute;left:0;top:0;width:100%;aspect-ratio:320/432;background:url('assets/ui/inventory-original.png') top/100% auto no-repeat;pointer-events:none}
+/* A scrollbar gutter shrinks percentage widths while cqw still uses the full
+   container width, separating the item cells from the painted inventory grid. */
+.d2-sheet.original-inventory{scrollbar-width:none}
+.d2-sheet.original-inventory::-webkit-scrollbar{display:none}
+.original-inventory>h2,.original-character>h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0;padding:0;border:0}.original-inventory>.sheet-tabs{position:relative;margin:0;top:0;height:135cqw;align-items:flex-end;padding:0 12px;pointer-events:none;visibility:hidden}.original-inventory .equipment-layout{position:absolute;inset:0 0 auto;height:75cqw;padding:0;background:none;display:block}.original-inventory .equip-slot{position:absolute!important;background:transparent!important;background-image:none!important;border:0!important;box-shadow:none!important;padding:0;display:grid;place-items:center}.original-inventory .equip-slot .slot-label,.original-inventory .equip-slot .slot-item-name,.original-inventory .equip-slot .slot-ghost{display:none}.original-inventory .equip-slot:hover{outline:1px solid #c7ac6d}.original-inventory .equip-slot .item-art{max-width:90%;max-height:95%;height:100%}
+.original-inventory .slot-main{left:6.25%;top:14.6875cqw;width:17.1875%;height:35cqw}.original-inventory .slot-off{left:78.4375%;top:14.6875cqw;width:17.1875%;height:35cqw}.original-inventory .slot-body{left:41.5625%;top:24.0625cqw;width:17.5%;height:25.625cqw}.original-inventory .slot-head{left:42.1875%;top:2.5cqw;width:16.875%;height:15.9375cqw}.original-inventory .slot-neck{left:65.3125%;top:10.9375cqw;width:7.1875%;height:7.5cqw}.original-inventory .slot-ring1{left:29.6875%;top:56.25cqw;width:7.1875%;height:7.5cqw}.original-inventory .slot-ring2{left:65.3125%;top:56.25cqw;width:7.1875%;height:7.5cqw}.original-inventory .slot-belt{left:42.5%;top:55.9375cqw;width:16.25%;height:7.8125cqw}.original-inventory .slot-boots{left:78.75%;top:56.875cqw;width:16.875%;height:16.25cqw}.original-inventory .slot-gloves{left:6.5625%;top:56.5625cqw;width:16.875%;height:16.5625cqw}
+.original-inventory .backpack-grid{position:absolute;left:5.9375%;top:79.6875cqw;width:90.625%;height:36.25cqw;min-height:0;border:0;grid-template-rows:repeat(4,1fr);background:transparent!important;gap:0}.original-inventory .bag-item{background:#25331e55!important;border:0;margin:1px}.original-inventory .gold-line{position:absolute;top:122.2cqw;left:26%;width:36%;height:5.6cqw;padding:0;margin:0;border:0;background:none;font-size:3.5cqw}.original-inventory .gold-line small,.original-inventory .gold-line>span{display:none}.original-inventory>.bag-heading{display:none}.original-inventory>.belt-heading{margin:14px 12px 6px}.original-inventory>.sheet-note{display:none}.original-inventory .inventory-belt{margin:0 12px}.original-inventory>.scroll-inventory,.original-inventory>.item-tooltip{margin:10px 12px}.original-inventory>#close,.original-inventory>#portalbutton{margin:6px 12px 14px}.original-inventory .scroll-item{font-size:13px}.original-inventory .item-tooltip:empty{display:none}
+.original-character-art{position:relative;width:100%;aspect-ratio:320/432;background:url('assets/ui/character-original.png') center/100% 100% no-repeat}.original-stat{position:absolute;display:flex;align-items:center;justify-content:space-between;padding:0 3px;color:#dfd2ad;font:3.3cqw Georgia;white-space:nowrap}.original-stat span{font-size:3.1cqw}.original-stat b{font-weight:normal;text-align:right}.original-stat:nth-child(3),.original-stat:nth-child(4),.original-stat:nth-child(5){flex-direction:column;justify-content:center;gap:4px}.original-stat-plus{position:absolute;left:37%;width:6.25%;height:4.63%;padding:0!important;margin:0!important;font:4cqw Georgia!important;background:#601d17!important;color:#e2c899;border:1px solid #9f7c4f!important}.original-points{position:absolute;top:75%;left:4%;width:43%;font:3.3cqw Georgia;color:#e0c58f}.original-sheet-footer{padding:10px 14px}.original-sheet-footer p{font-size:14px;margin:6px 0}.original-character>#close{margin:0 14px 14px}
+@media(max-width:600px){.hud-info{font-size:10px;bottom:112%}.hud-info #pointnotice{display:none}.original-hud .orb{font-size:1.8cqw}.original-hud .action-icon kbd{font-size:1.8cqw}.modal:has(.original-character),.modal:has(.original-inventory){padding:4px 4px 90px}.d2-sheet.original-inventory,.d2-sheet.original-character{max-height:calc(100vh - 100px)}.skill-picker{bottom:15vw}.topbar .toolbar{max-width:210px}#nearby{bottom:16vw}}
+.d2-skills .original-tree{display:block;position:relative;width:100%;min-width:0;max-width:480px;aspect-ratio:320/432;padding:0;border:0;background-size:100% 100%;background-repeat:no-repeat;box-shadow:none;image-rendering:pixelated;container-type:inline-size}.d2-skills .original-tree .skill-node{position:absolute;width:15%;height:11.111%;min-height:0;margin:0!important;padding:0!important;border:0;background:transparent;box-shadow:none;transform:none}.original-tree .skill-links{display:none}.original-tree .skill-glyph,.original-tree .original-skill-icon{width:100%;height:100%}.original-tree .skill-node small{font-size:3.3cqw}.d2-skills .skill-layout{grid-template-columns:minmax(280px,480px) minmax(220px,1fr)}@media(max-width:700px){.d2-skills .skill-layout{grid-template-columns:1fr}.d2-skills .original-tree{max-width:360px;margin:auto}}
+
+.d2-sheet.original-inventory,.d2-sheet.original-character{width:min(480px,max(320px,calc((100vh - 240px)*.74074)))}#nearby{bottom:205px}.original-stat b{font-variant-numeric:tabular-nums}.original-hud .hud-info{bottom:105%}.skill-synergies{font-size:14px;border-top:1px solid #7a745d;padding-top:10px;margin-top:12px}.skill-synergies>div{margin-top:7px}.skill-synergies small{display:block;color:#b5ac96;font-size:12px}.skill-synergies p{font-size:12px!important}
+
+/* The 800x600 panel frame has a 320x432 tree at (0,60) within 400x552. */
+.modal:has(.original-skill-panel){display:flex;align-items:flex-start;justify-content:flex-end;padding:0;background:transparent;pointer-events:none}
+.panel.original-skill-panel{position:relative;pointer-events:auto;width:min(50vw,calc((100vh - min(72px,6vw))*400/552));height:auto;aspect-ratio:400/552;max-height:none;padding:0;border:0;background:transparent;box-shadow:none;overflow:visible;container-type:inline-size}
+.original-skill-panel>.eyebrow,.original-skill-panel>h2,.original-skill-panel>#close{display:none}
+.d2-skills.original-skill-panel .original-tree{position:absolute;left:0;top:10.869565%;width:80%;height:78.26087%;max-width:none;aspect-ratio:auto;background-size:100% 100%}
+.tree-border{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;image-rendering:pixelated}
+.original-skill-panel .tree-points{position:absolute;left:73.5%;top:2%;width:25%;height:22%;font:3.1cqw Georgia;text-transform:uppercase;letter-spacing:.15cqw;text-align:center;color:#e2dfce;text-shadow:1px 1px #000}
+.tree-points span{display:block;max-width:90%;margin:auto;line-height:1.05}.tree-points b{display:block;position:absolute;top:55%;width:100%;font-weight:normal;font-size:5cqw}
+.panel.original-skill-panel .tree-tab{position:absolute;left:73.3%;width:25.5%;height:23.6%;padding:8%;padding:0 2%;margin:0;background:transparent;border:0;color:#d6d4c7;text-shadow:1px 2px #000;font:3.3cqw Georgia;letter-spacing:.3cqw;line-height:1.1;text-transform:uppercase;box-shadow:none}
+.panel.original-skill-panel .tree-tab.active{color:#fff3c9}.panel.original-skill-panel .tree-tab:hover{color:#eec97b;background:#b3994a0c}
+.original-skill-panel .skill-node .skill-glyph{display:block;line-height:1}.original-skill-panel .skill-node.unlearned .original-skill-icon{filter:grayscale(1) brightness(.58)}
+.original-skill-panel .skill-node.can-learn:hover .original-skill-icon{filter:none}.original-skill-panel .skill-node:hover,.original-skill-panel .skill-node:focus-visible{outline:1px solid #cab882;outline-offset:1px}
+.original-skill-panel .skill-node small{position:absolute;right:-6%;bottom:-17%;background:#0d0d0dc0;color:#9898ed;font:4cqw Georgia;line-height:1;padding:0 2px;margin:0}
+.panel.original-skill-panel .tree-close{position:absolute;left:53.4375%;top:88.888889%;width:10%;height:7.407407%;min-height:0;transform:none;box-shadow:none;padding:0;margin:0;border:0;background:url("assets/ui/town/buysellbtn-10.png") center/100% 100% no-repeat;image-rendering:pixelated;z-index:2;cursor:pointer}
+.panel.original-skill-panel .original-tree[data-skill-class="1"]:is([data-skill-page="1"],[data-skill-page="2"]) .tree-close,
+.panel.original-skill-panel .original-tree[data-skill-class="4"][data-skill-page="2"] .tree-close{left:4.6875%;top:89.351852%}
+.panel.original-skill-panel .tree-close:active{background-image:url("assets/ui/town/buysellbtn-11.png")}
+.panel.original-skill-panel .tree-close:focus-visible{outline:2px solid #e8cf81;outline-offset:2px}
+.tree-tooltip[hidden]{display:none}.tree-tooltip{position:absolute;right:100%;top:10.87%;width:min(350px,48vw);max-height:calc(100vh - 170px);overflow:auto;background:#000e;border:1px solid #77715c;text-align:center;color:#ded9c7;padding:15px;box-shadow:0 4px 20px #000b;z-index:10;pointer-events:none;font:14px Georgia;line-height:1.4}
+.tree-tooltip h3{font-size:21px;color:#ead5a7}.tree-tooltip p{font-size:14px;line-height:1.4;margin:10px 0;color:#d1d1c5}.tree-tooltip .skill-damage{font-size:14px;margin:10px 0;padding:8px 0}.tree-tooltip .tree-learn-hint{color:#cdbb86}.tree-tooltip .skill-synergies{font-size:13px}.tree-tooltip .skill-synergies small{font-size:12px}
+.modal:has(.classic-escape){background:#0006;place-items:start center;padding-top:29vh}
+.panel.classic-escape{width:min(850px,96vw);max-height:65vh;overflow:visible;border:0;padding:0;background:transparent;box-shadow:none;text-align:center}
+.classic-escape>.eyebrow,.classic-escape>h2,.classic-escape>#close{display:none}.escape-actions{display:flex;flex-direction:column;align-items:center;gap:4px}
+.panel .escape-option{display:flex;align-items:center;justify-content:space-between;gap:30px;width:100%;padding:5px 12px;margin:0;border:0;background:none;box-shadow:none;color:#c3ab6b;text-transform:uppercase;letter-spacing:5px;font:clamp(20px,3.5vw,43px) Georgia;letter-spacing:5px;text-shadow:1px 1px #15140b,-1px -1px #e0d2a266,2px 3px 2px #000;line-height:1.1}
+.escape-option span{flex:1}.escape-option .menu-pentagram{--pent-width:44px;display:block;flex:0 0 var(--pent-width);width:var(--pent-width);height:calc(var(--pent-width)*53/52);opacity:0;background:url("assets/ui/menu-pentagram.png") 0 0/calc(var(--pent-width)*8) 100% no-repeat;image-rendering:pixelated;animation:menu-pentagram-spin .8s steps(8) infinite;}@keyframes menu-pentagram-spin{to{background-position:calc(var(--pent-width)*-8) 0;}}
+.escape-label{display:flex;justify-content:center;align-items:center;min-width:0}.escape-label img{display:block;max-width:100%;height:auto;max-height:43px;image-rendering:pixelated}.escape-label .original-bitmap-text{flex:none;max-width:100%}
+.panel .escape-option:hover,.panel .escape-option:focus{color:#eadba7;background:none;outline:none}.escape-option:hover .menu-pentagram,.escape-option:focus .menu-pentagram{opacity:1}
+@media(max-width:600px){.panel.original-skill-panel{width:min(80vw,calc((100vh - 9vw)*400/552))}.tree-tooltip{position:fixed;right:0;top:0;width:100vw;max-height:44vh;z-index:12}.panel .escape-option{font-size:20px;letter-spacing:2px;gap:5px}.escape-option .menu-pentagram{--pent-width:28px}.modal:has(.classic-escape){padding-top:30vh}}
+
+.hud.original-hud{z-index:12}.modal:has(.original-skill-panel){z-index:10}.modal:has(.classic-escape){z-index:13}
+
+.bag-item{position:relative}.tome-quantity{position:absolute;bottom:1px;right:2px;color:#eee4c3;background:#000b;font:12px Georgia;pointer-events:none}.scroll-art{object-fit:contain;image-rendering:pixelated}.original-inventory .bag-item .scroll-art{height:100%;width:100%;max-width:100%;max-height:100%;padding:1px}.identify-cursor,.identify-cursor button,.identify-cursor canvas{cursor:help!important}.potion-slot .scroll-art{height:95%;width:90%}
+
+
+.original-item-icon{max-width:100%;max-height:100%;object-fit:contain;image-rendering:pixelated;pointer-events:none}.equip-slot .original-item-icon{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);max-width:85%;max-height:75%}.potion-slot .original-item-icon{width:28px;height:28px;object-fit:contain}.bag-item .original-item-icon{width:auto;height:auto;max-width:100%;max-height:100%}
+
+#monster-target{position:fixed;top:86px;left:50%;transform:translateX(-50%);width:min(320px,42vw);height:25px;border:2px solid #554833;box-shadow:0 1px 3px #000;background:#100b08;color:#ece6d4;text-align:center;font:17px Georgia,serif;text-shadow:1px 2px #000;pointer-events:none;z-index:15}#monster-target:before{content:'';position:absolute;inset:0;width:var(--health);background:linear-gradient(#651614,#861d18 50%,#54100e)}#monster-target span{position:relative;line-height:21px}#monster-target.unique{color:#d1b374}#monster-target[hidden]{display:none}@media(max-width:700px){#monster-target{top:110px;width:45vw;font-size:14px}}
+
+/* Original red point-allocation buttons, with native normal/pressed/disabled states. */
+.original-hud #hud-character,.original-hud #hud-skills{top:62.5%;width:3.75%;height:28.846154%;min-height:0;background:transparent url('assets/ui/points-normal.png') center/100% 100% no-repeat;box-shadow:none;border:0;border-radius:0;image-rendering:pixelated}
+.original-hud #hud-character{left:25.75%}.original-hud #hud-skills{left:70.25%}
+.original-hud #hud-character:active:not(:disabled),.original-hud #hud-skills:active:not(:disabled){background-image:url('assets/ui/points-pressed.png')}
+.original-hud #hud-character:disabled,.original-hud #hud-skills:disabled{background-image:url('assets/ui/points-disabled.png');opacity:1;filter:none;cursor:default}
+.original-hud #hud-character:focus-visible,.original-hud #hud-skills:focus-visible{outline:1px solid #e5c886;outline-offset:1px}
+
+/* Native left-side character sheet: no generic footer or scroll container. */
+.modal:has(.original-character.native-side-panel){display:flex;align-items:flex-start;justify-content:flex-start;padding:0;background:transparent;pointer-events:none;overflow:visible}
+.panel.original-character.native-side-panel{position:relative;pointer-events:auto;width:min(50vw,calc((100dvh - min(72px,6vw))*400/552));height:auto;aspect-ratio:400/552;max-height:none;max-width:none;margin:0;padding:0;border:0;background:transparent;box-shadow:none;overflow:visible;container-type:inline-size}
+.original-character.native-side-panel>.eyebrow,.original-character.native-side-panel>h2,.original-character.native-side-panel>#close{display:none}
+.original-character.native-side-panel .original-character-art{position:absolute;left:20%;top:10.869565%;width:80%;height:78.26087%;aspect-ratio:auto;container-type:inline-size}
+.native-panel-border{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;image-rendering:pixelated}
+.original-character .native-panel-close{position:absolute;left:40%;top:90%;width:12.5%;height:9.26%;padding:0;margin:0;border:0;background:transparent;color:#d2caaa;font-size:8cqw;line-height:1;box-shadow:none}
+.character-combat-tooltip{position:fixed;z-index:40;width:250px;padding:10px;background:#000e;border:1px solid #796b49;color:#e6dec7;font:14px Georgia;text-align:center;pointer-events:none}.character-combat-tooltip[hidden]{display:none}.character-combat-tooltip strong,.character-combat-tooltip span{display:block;margin:4px 0}
+[data-character-tip]:focus-visible{outline:1px solid #d5be7a}
+
+.native-panel-close{background:transparent url('assets/ui/stash/buysellbtn-10.png') center/100% 100% no-repeat!important;font-size:0!important;color:transparent!important;border:0!important;box-shadow:none!important;image-rendering:pixelated}.native-panel-close:active{background-image:url('assets/ui/stash/buysellbtn-11.png')!important}
+
+.original-character .pool-value{justify-content:flex-end;font-size:3cqw}.original-character .pool-value span{display:none}.original-character .character-close{left:40%;top:90.046296%;width:10%;height:7.407407%}
+/* Two original side panels, sharing the existing inventory item controller. */
+.modal.native-stash-open,.modal.native-inventory-open{position:fixed;inset:0;display:block;padding:0;background:transparent;pointer-events:none;overflow:visible}
+.modal.native-stash-open>.native-inventory-frame,.modal.native-inventory-open>.native-inventory-frame,.native-stash-frame,.panel.original-quest-panel{position:absolute;top:0;width:min(50vw,calc((100dvh - min(72px,6vw))*400/552));aspect-ratio:400/552;height:auto;max-height:none;max-width:none;margin:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;overflow:visible;pointer-events:auto;container-type:inline-size}
+.modal.native-stash-open>.native-inventory-frame,.modal.native-inventory-open>.native-inventory-frame{right:0}.native-stash-frame,.panel.original-quest-panel{left:0}
+.native-inventory-frame:before{content:none}.native-inventory-art{position:absolute;left:0;top:10.869565%;width:80%;height:78.26087%;aspect-ratio:auto;container-type:inline-size}
+.native-inventory-art>.eyebrow,.native-inventory-art>h2,.native-inventory-art>.sheet-tabs,.native-inventory-art>.belt-heading,.native-inventory-art>.inventory-belt,.native-inventory-art>.sheet-note,.native-inventory-art>.bag-heading,.native-inventory-art>.item-tooltip,.native-inventory-art>#close{display:none}
+.native-inventory-art .gold-line{cursor:pointer}.native-inventory-art .native-inventory-close{position:absolute;left:5.625%;top:89.12037%;width:10%;height:7.407407%;padding:0;margin:0}
+.native-stash-art{position:absolute;left:20%;top:10.869565%;width:80%;height:78.26087%;container-type:inline-size;background:url('assets/ui/stash/tradestash-assembled-0.png') 0 0/100% 100% no-repeat;image-rendering:pixelated}
+.native-stash-grid{position:absolute;left:23.125%;top:18.981481%;width:54.375%;height:53.703704%;padding:0;border:0}
+.native-stash-item{position:absolute;margin:0!important;padding:0!important;min-height:0;border:0!important;border-radius:0;background:#14381844!important;box-shadow:none!important;display:flex;align-items:center;justify-content:center;image-rendering:pixelated}.native-stash-item:hover{outline:1px solid #b8b49b}.native-stash-item .item-art,.native-stash-item .original-item-icon,.native-stash-item .scroll-art{width:auto;height:auto;max-width:100%;max-height:100%;pointer-events:none}
+.native-stash-art button{margin:0!important}
+.native-stash-close{position:absolute;left:85%;top:88.888889%;width:10%;height:7.407407%;margin:0;padding:0}
+.native-stash-gold{position:absolute;left:23.4375%;top:5.092593%;width:6.25%;height:4.166667%;margin:0;padding:0;border:0;background:transparent url('assets/ui/stash/goldcoinbtn-0.png') center/100% 100% no-repeat}.native-stash-gold:active{background-image:url('assets/ui/stash/goldcoinbtn-1.png')}
+.native-stash-balance{position:absolute;left:30%;top:5.555556%;width:47%;text-align:center;color:#e3d6ac;font:4cqw Georgia}.native-stash-limit{position:absolute;left:24.375%;top:11.342593%;font:3.8cqw Georgia;color:#d6c796}
+.native-stash-pages{position:absolute;left:35%;top:81%;width:30%;display:flex;align-items:center;justify-content:center;gap:5%;font:3.5cqw Georgia;color:#caba91}.native-stash-pages button{width:8cqw;height:6cqw;min-height:0;margin:0;padding:0;border:0;background:#0009;color:#caba91;font:6cqw Georgia;line-height:1}.native-stash-pages button:disabled{opacity:.25}
+.native-stash-tooltip{position:absolute;left:95%;top:20%;width:250px;z-index:40;background:#000e;border:1px solid #74684e;padding:12px;color:#d8d2bd;text-align:center;font:14px Georgia;pointer-events:none}.native-stash-tooltip[hidden]{display:none}.native-stash-tooltip span{display:block}
+.native-gold-dialog{position:absolute;left:8%;right:8%;top:30%;z-index:50;padding:4%;background:#080a09;border:2px ridge #9e8551;color:#e5d3a5;text-align:center;font:4.5cqw Georgia}.native-gold-dialog label{display:block}.native-gold-dialog input{width:90%;font:5cqw Georgia}.native-gold-dialog button{font:4cqw Georgia;margin:3%}
+.modal:has(.original-quest-panel){display:block;padding:0;background:transparent;pointer-events:none;overflow:visible}.original-quest-panel>.eyebrow,.original-quest-panel>h2,.original-quest-panel>#close{display:none}
+.original-quest-art{position:absolute;left:20%;top:10.869565%;width:80%;height:78.26087%;container-type:inline-size;background:url('assets/ui/quests/questbackground.png') center/100% 100% no-repeat;image-rendering:pixelated}
+.original-quest-tabs{position:absolute;left:1.875%;right:0;top:0;height:7.175926%;display:flex}.original-quest-tabs button{width:20%;height:100%;min-height:0;margin:0;padding:0;border:0;border-radius:0;background:transparent center/100% 100% no-repeat}.original-quest-tabs button:disabled{filter:brightness(.45);opacity:1}
+.original-quest-choice{position:absolute;width:25%;height:21.990741%;min-height:0;padding:0;margin:0;border:0;border-radius:0;background:transparent url('assets/ui/quests/questsockets-0.png') center/100% 100% no-repeat;box-shadow:none;image-rendering:pixelated}.original-quest-choice.selected{background-image:url('assets/ui/quests/questsockets-1.png')}.original-quest-choice img{position:absolute;left:5%;top:9.473684%;width:90%;height:90.526316%;image-rendering:pixelated;pointer-events:none}.original-quest-choice.not-started img{filter:brightness(.28)}
+.original-quest-art h3{position:absolute;left:3%;right:3%;top:52%;margin:0;height:6%;display:flex;justify-content:center;align-items:center;color:#d3bc76;font:4.3cqw Georgia;text-align:center}
+.original-quest-description{position:absolute;left:3.125%;top:58.564815%;width:93.75%;height:29%;overflow:hidden;margin:0;padding:2%;color:#d2c6a1;font:4cqw Georgia;line-height:1.3;text-align:left}.original-quest-description p{font:inherit;margin:5px 0}
+.original-quest-art .quest-log-close,.original-quest-art .quest-log-replay{position:absolute;top:90.277778%;width:10%;height:7.407407%;min-height:0;margin:0;padding:0;border:0;border-radius:0;box-sizing:border-box;box-shadow:none;transform:none;line-height:0;image-rendering:pixelated}
+.original-quest-art .quest-log-close{left:86.5625%}
+.original-quest-art .quest-log-replay{left:70%;background:transparent url('assets/ui/quests/questlast-0.png') center/93.75% 93.75% no-repeat}
+.original-quest-art .quest-log-replay:hover{background-color:transparent;border:0;box-shadow:none;transition:none}
+.original-quest-art .quest-log-replay:active{background-image:url('assets/ui/quests/questlast-1.png')}
+.original-quest-art .quest-log-replay:disabled{opacity:1;filter:brightness(.5);cursor:default}
+.original-quest-art .quest-log-replay:focus-visible{outline:1px solid #d3bc76;outline-offset:1px}
+
+.original-quest-choice .original-quest-plaque{position:absolute;left:5%;top:9.473684%;width:90%;height:90.526316%;background-size:2700% 100%;background-repeat:no-repeat;image-rendering:pixelated;pointer-events:none}.native-stash-pages[hidden]{display:none}
+
+#carried-item{display:flex;align-items:center;justify-content:center;box-sizing:border-box;image-rendering:pixelated}#carried-item .original-item-icon,#carried-item .scroll-art{width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;image-rendering:pixelated}#carried-item.carry-valid{background:#2d782944;outline:1px solid #8cbd79}#carried-item.carry-invalid{background:#8f181844;outline:1px solid #cd7469}.native-stash-item{touch-action:none}
+
+/* Native sockets retain their artwork in every pointer/focus state. */
+.original-quest-art .original-quest-choice:hover,.original-quest-art .original-quest-choice:focus-visible{background:transparent url('assets/ui/quests/questsockets-0.png') center/100% 100% no-repeat;border:0;box-shadow:none;transition:none}
+.original-quest-art .original-quest-choice.selected:hover,.original-quest-art .original-quest-choice.selected:focus-visible{background-image:url('assets/ui/quests/questsockets-1.png')}
+.original-quest-art .original-quest-tabs button:hover{background-color:transparent;border:0;transition:none}
+
+@keyframes original-quest-completion{from{background-position:0% 0}to{background-position:92.3076923077% 0}}
+.original-quest-choice .original-quest-plaque.quest-completing{animation:original-quest-completion .96s steps(24,end) both}
+
+/* Native poison feedback: tint the life liquid without recolouring its frame. */
+.original-hud .life.poisoned:before{filter:hue-rotate(100deg) saturate(1.3)}
+
+.quality-runeword{color:#c7b377!important}.socket-sequence{color:#c7b377}
+/* Original inventory sockets appear when the containing item is highlighted. */
+.item-sockets{opacity:0;pointer-events:none}
+button:hover>.socketed-item-icon .item-sockets,button:focus-visible>.socketed-item-icon .item-sockets,button.selected>.socketed-item-icon .item-sockets,#carried-item .item-sockets{opacity:1}
+.socketed-item-icon image{image-rendering:pixelated;pointer-events:none}
+/* Native runeword description: borderless translucent black with original glyphs. */
+.hover-item:has(>.native-item-tooltip),.native-stash-tooltip:has(>.native-item-tooltip),.vendor-tooltip:has(>.native-item-tooltip){padding:4px 6px;background:rgba(0,0,0,.8);border:0;box-shadow:none;max-height:none;overflow:visible;width:max-content;max-width:calc(100vw - 16px);z-index:1000}
+.native-item-tooltip .native-item-line{display:flex;justify-content:center;align-items:center;height:var(--item-line-height);white-space:nowrap;margin:0;padding:0}
+.native-item-tooltip .original-bitmap-text{flex-shrink:0;margin:0;padding:0;line-height:1}
+.native-item-tooltip .original-bitmap-text>span{margin:0;padding:0}
+.original-inventory .equip-slot:has(>.socketed-item-icon):hover,.original-inventory .equip-slot:has(>.socketed-item-icon):focus-visible{background:rgba(20,58,27,.75)!important}
+
+/* Match the native belt's 29px cells and 2px dividers on the 800px HUD. */
+.original-hud #hud-potions{left:52.875%;top:62.5%;width:15.25%;height:28.846154%}
+.original-hud .potion-belt{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.25cqw;height:100%}
+.original-hud .potion-slot{width:100%!important;height:100%!important;min-width:0;align-items:center;justify-content:center;transition:none}
+.original-hud .potion-slot .original-item-icon{width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;display:block;margin:0}
+
+/* Native item pixels scale with the 320px inventory/stash art, not screen pixels. */
+.native-inventory-art .original-item-icon,.native-stash-art .original-item-icon{width:var(--native-item-width);height:var(--native-item-height);max-width:100%;max-height:100%;object-fit:contain;image-rendering:pixelated}
+
+.original-hud .hud-meter{pointer-events:auto;overflow:visible}
+.original-hud .hud-meter:is(:hover,:focus-visible)::after{
+ content:attr(data-value);position:absolute;bottom:calc(100% + 4px);left:50%;transform:translateX(-50%);
+ padding:2px 6px;background:#000e;color:#fff;white-space:nowrap;font:clamp(12px,1.6cqw,20px) Georgia,serif;
+ pointer-events:none;z-index:5
+}
+
+.modal:has(.native-hireling){background:transparent;justify-content:flex-start}
+.panel.native-hireling{position:absolute;inset:0 auto auto 0;width:auto;max-width:100%;max-height:100%;display:flex;align-items:flex-start;padding:0;border:0;background:transparent;box-shadow:none;text-align:center;overflow:auto}
+.native-hireling>.eyebrow,.native-hireling>h2,.native-hireling>#close{display:none}
+.hire-sheet{position:relative;flex:none;width:min(64vw,calc(92dvh * 320 / 432));aspect-ratio:320/432;container-type:inline-size;background:url('assets/ui/hireling-original.png') center/100% 100%;image-rendering:pixelated}
+.hire-sheet .hire-slot,.hire-sheet .native-panel-close,.hire-cell{position:absolute;display:grid;place-items:center;box-sizing:border-box;margin:0;padding:0;min-width:0;min-height:0}
+.hire-sheet .hire-slot,.hire-sheet .hire-slot:hover{border:0;background:transparent;box-shadow:none}
+.hire-slot .original-item-icon{width:var(--native-item-width);height:var(--native-item-height)}
+.hire-cell{color:#eadcbc;font:3.5cqw Georgia,serif;line-height:1;text-align:center}
+.hire-pack{max-width:35vw;max-height:85dvh;overflow:auto;background:#181612;color:#ddc898;padding:6px}
+.hire-pack button{display:flex;align-items:center;width:100%;gap:6px}
+.hire-pack img,.hire-pack svg{width:26px;height:30px;object-fit:contain}

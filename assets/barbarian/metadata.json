@@ -1,0 +1,22 @@
+{
+  "shout": {
+    "src": "assets/barbarian/shout.png",
+    "frames": 15,
+    "directions": 32,
+    "cell": 128,
+    "anchorX": 40,
+    "anchorY": 24,
+    "source": "data\\global\\missiles\\BAYellShockwave01.dcc",
+    "archive": "d2data.mpq"
+  },
+  "warcry": {
+    "src": "assets/barbarian/warcry.png",
+    "frames": 16,
+    "directions": 32,
+    "cell": 128,
+    "anchorX": 43,
+    "anchorY": 24,
+    "source": "data\\global\\missiles\\WarcryShockwave.dcc",
+    "archive": "d2data.mpq"
+  }
+}

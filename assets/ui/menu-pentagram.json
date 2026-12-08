@@ -1,0 +1,11 @@
+{
+  "src": "assets/ui/menu-pentagram.png",
+  "frames": 8,
+  "width": 52,
+  "height": 53,
+  "sheetWidth": 416,
+  "source": "data\\global\\ui\\CURSOR\\pentspin.DC6",
+  "archive": "d2data.mpq",
+  "sha256": "231eb59931556348347eafb933d4138e9314cc63c385b865666cc3122918d3d0",
+  "nativeFrameRate": null
+}

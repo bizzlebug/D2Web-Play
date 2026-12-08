@@ -1,0 +1,65 @@
+[
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\D2logoBlackLeft.DC6",
+    "output": "d2logoblackleft.dc6",
+    "bytes": 195294,
+    "sha256": "06772fa176690a7296731a7f90df3f9c0c0846116a6bec31cce2212602355f29"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\D2logoBlackRight.DC6",
+    "output": "d2logoblackright.dc6",
+    "bytes": 191154,
+    "sha256": "c615cf8e7a3eaef3e351392f6f3aa391eaee269dc71ba6110c6aaceb79cd88b9"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\D2logoFireLeft.DC6",
+    "output": "d2logofireleft.dc6",
+    "bytes": 409831,
+    "sha256": "c71414261098590904794c41c3014074ea15e546975db7dee7ed48888ec9257e"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\D2logoFireRight.DC6",
+    "output": "d2logofireright.dc6",
+    "bytes": 384087,
+    "sha256": "dae1b77ca9ba8a250fe838e47a567542e091b34af4264d5659780c741dc6334b"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\MediumButtonBlank.dc6",
+    "output": "mediumbuttonblank.dc6",
+    "bytes": 9272,
+    "sha256": "e16ecbc39c07cc7c103713c2632253588c582dbc55796d877c26e7e9c8ce8053"
+  },
+  {
+    "archive": "D2EXP.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\gameselectscreenEXP.dc6",
+    "output": "gameselectscreenexp.dc6",
+    "bytes": 488892,
+    "sha256": "d89f3cb04bee92db7970bfffc61aa9c0c7738e48113608f8336043259cc21616"
+  },
+  {
+    "archive": "D2EXP.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\WideButtonBlank02.dc6",
+    "output": "widebuttonblank02.dc6",
+    "bytes": 19640,
+    "sha256": "524c431a5cdbdd8bf5e990440414094347715d66ffba86df95faee2b55e538a3"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\palette\\sky\\pal.dat",
+    "output": "sky.pal",
+    "bytes": 768,
+    "sha256": "09962ed74b2794d18a2ea8661e9e9606500cb8539dc75e24106ece4dcb938b5a"
+  },
+  {
+    "archive": "D2EXP.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\NarrowButtonBlank.dc6",
+    "output": "narrowbuttonblank.dc6",
+    "bytes": 14080,
+    "sha256": "0557190cda97b9dba967210af50322a3bdf76ca9b5b8acd08b2031a6db39877c"
+  }
+]

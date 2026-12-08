@@ -1,0 +1,1555 @@
+{
+  "skills": {
+    "Frozen Armor": {
+      "source": "frozenarmor",
+      "target": ""
+    },
+    "Shiver Armor": {
+      "source": "shiverarmor",
+      "target": ""
+    },
+    "Enchant": {
+      "source": "enchant",
+      "target": ""
+    },
+    "Thunder Storm": {
+      "source": "thunderstorm",
+      "target": ""
+    },
+    "Energy Shield": {
+      "source": "energyshield",
+      "target": ""
+    },
+    "Chilling Armor": {
+      "source": "chillingarmor",
+      "target": ""
+    },
+    "Bone Armor": {
+      "source": "bonearmor",
+      "target": ""
+    },
+    "Might": {
+      "source": "might",
+      "target": "might"
+    },
+    "Prayer": {
+      "source": "prayer",
+      "target": "prayer"
+    },
+    "Resist Fire": {
+      "source": "resistfire",
+      "target": "resistfire"
+    },
+    "Holy Fire": {
+      "source": "holyfire",
+      "target": ""
+    },
+    "Thorns": {
+      "source": "thorns",
+      "target": "thorns"
+    },
+    "Defiance": {
+      "source": "defiance",
+      "target": "defiance"
+    },
+    "Resist Cold": {
+      "source": "resistcold",
+      "target": "resistcold"
+    },
+    "Blessed Aim": {
+      "source": "blessedaim",
+      "target": "blessedaim"
+    },
+    "Cleansing": {
+      "source": "cleansing",
+      "target": "cleansing"
+    },
+    "Resist Lightning": {
+      "source": "resistlight",
+      "target": "resistlight"
+    },
+    "Concentration": {
+      "source": "concentration",
+      "target": "concentration"
+    },
+    "Holy Freeze": {
+      "source": "holywind",
+      "target": "holywindcold"
+    },
+    "Vigor": {
+      "source": "stamina",
+      "target": "stamina"
+    },
+    "Conversion": {
+      "source": "",
+      "target": "conversion"
+    },
+    "Holy Shield": {
+      "source": "holyshield",
+      "target": ""
+    },
+    "Holy Shock": {
+      "source": "holyshock",
+      "target": ""
+    },
+    "Sanctuary": {
+      "source": "sanctuary",
+      "target": ""
+    },
+    "Meditation": {
+      "source": "meditation",
+      "target": "meditation"
+    },
+    "Fanaticism": {
+      "source": "fanaticism",
+      "target": "fanaticism"
+    },
+    "Conviction": {
+      "source": "conviction",
+      "target": "conviction"
+    },
+    "Redemption": {
+      "source": "redemption",
+      "target": ""
+    },
+    "Salvation": {
+      "source": "resistall",
+      "target": "resistall"
+    },
+    "Shout": {
+      "source": "shout",
+      "target": "shout"
+    },
+    "Battle Orders": {
+      "source": "battleorders",
+      "target": "battleorders"
+    },
+    "Battle Command": {
+      "source": "battlecommand",
+      "target": "battlecommand"
+    },
+    "Cyclone Armor": {
+      "source": "cyclonearmor",
+      "target": ""
+    },
+    "Hurricane": {
+      "source": "hurricane",
+      "target": ""
+    },
+    "Burst of Speed": {
+      "source": "quickness",
+      "target": ""
+    },
+    "Fade": {
+      "source": "fade",
+      "target": ""
+    },
+    "Venom": {
+      "source": "venomclaws",
+      "target": ""
+    }
+  },
+  "states": {
+    "frozenarmor": [
+      "frozenarmor"
+    ],
+    "shiverarmor": [
+      "shiverarmor"
+    ],
+    "enchant": [],
+    "thunderstorm": [
+      "thunderstormback"
+    ],
+    "energyshield": [
+      "energyshield"
+    ],
+    "chillingarmor": [
+      "chillarmor"
+    ],
+    "bonearmor": [
+      "bonearmor_front",
+      "bonearmor_back"
+    ],
+    "might": [
+      "aura_might_front",
+      "aura_might_back"
+    ],
+    "prayer": [
+      "aura_prayer_front",
+      "aura_prayer_back"
+    ],
+    "resistfire": [
+      "aura_resistfire"
+    ],
+    "holyfire": [
+      "aura_holyfire_front",
+      "aura_holyfire_back"
+    ],
+    "thorns": [
+      "aura_thorns_front",
+      "aura_thorns_back"
+    ],
+    "defiance": [
+      "aura_defiance_front",
+      "aura_defiance_back"
+    ],
+    "resistcold": [
+      "aura_resistcold"
+    ],
+    "blessedaim": [
+      "blessedaimfront",
+      "blessedaimback"
+    ],
+    "cleansing": [
+      "cleansingfront",
+      "cleansingback"
+    ],
+    "resistlight": [
+      "aura_resistlight"
+    ],
+    "concentration": [
+      "concentrationfront",
+      "concentrationback"
+    ],
+    "holywind": [
+      "holyfreeze"
+    ],
+    "holywindcold": [],
+    "stamina": [
+      "staminafront",
+      "staminaback"
+    ],
+    "conversion": [
+      "conversionaura"
+    ],
+    "holyshield": [],
+    "holyshock": [
+      "holyshockfront",
+      "holyshockback"
+    ],
+    "sanctuary": [
+      "sanctuaryfront",
+      "sanctuaryback"
+    ],
+    "meditation": [
+      "meditationfront"
+    ],
+    "fanaticism": [
+      "fanaticismfront",
+      "fanaticismback"
+    ],
+    "conviction": [
+      "convictionback"
+    ],
+    "redemption": [
+      "redemptionback"
+    ],
+    "resistall": [
+      "aura_resistall_front",
+      "aura_resistall_back"
+    ],
+    "shout": [
+      "shout"
+    ],
+    "battleorders": [
+      "battleorders"
+    ],
+    "battlecommand": [
+      "battlecommand"
+    ],
+    "cyclonearmor": [
+      "cyclonearmor1front",
+      "cyclonearmor2front",
+      "cyclonearmor3front"
+    ],
+    "hurricane": [],
+    "quickness": [
+      "quickness"
+    ],
+    "fade": [
+      "fade"
+    ],
+    "venomclaws": [],
+    "convicted": [
+      "convictionback"
+    ]
+  },
+  "overlays": {
+    "aura_defiance_back": {
+      "src": "assets/state-overlays/aura_defiance_back.png",
+      "frames": 15,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 40,
+      "anchorY": 31,
+      "preDraw": true,
+      "rate": 8,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "aura_defiance_front": {
+      "src": "assets/state-overlays/aura_defiance_front.png",
+      "frames": 15,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 40,
+      "anchorY": 26,
+      "preDraw": false,
+      "rate": 8,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "aura_holyfire_back": {
+      "src": "assets/state-overlays/aura_holyfire_back.png",
+      "frames": 19,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 46,
+      "anchorY": 28,
+      "preDraw": true,
+      "rate": 16,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "aura_holyfire_front": {
+      "src": "assets/state-overlays/aura_holyfire_front.png",
+      "frames": 19,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 46,
+      "anchorY": 12,
+      "preDraw": false,
+      "rate": 16,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "aura_might_back": {
+      "src": "assets/state-overlays/aura_might_back.png",
+      "frames": 15,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 38,
+      "anchorY": 23,
+      "preDraw": true,
+      "rate": 16,
+      "offsetX": 4,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "aura_might_front": {
+      "src": "assets/state-overlays/aura_might_front.png",
+      "frames": 15,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 38,
+      "anchorY": 9,
+      "preDraw": false,
+      "rate": 16,
+      "offsetX": 4,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "aura_prayer_back": {
+      "src": "assets/state-overlays/aura_prayer_back.png",
+      "frames": 16,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 44,
+      "anchorY": 32,
+      "preDraw": true,
+      "rate": 8,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "aura_prayer_front": {
+      "src": "assets/state-overlays/aura_prayer_front.png",
+      "frames": 16,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 44,
+      "anchorY": 25,
+      "preDraw": false,
+      "rate": 8,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "aura_resistall_back": {
+      "src": "assets/state-overlays/aura_resistall_back.png",
+      "frames": 20,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 43,
+      "anchorY": 26,
+      "preDraw": true,
+      "rate": 16,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "aura_resistall_front": {
+      "src": "assets/state-overlays/aura_resistall_front.png",
+      "frames": 20,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 42,
+      "anchorY": 26,
+      "preDraw": false,
+      "rate": 16,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "aura_resistcold": {
+      "src": "assets/state-overlays/aura_resistcold.png",
+      "frames": 20,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 43,
+      "anchorY": 26,
+      "preDraw": true,
+      "rate": 16,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "aura_resistfire": {
+      "src": "assets/state-overlays/aura_resistfire.png",
+      "frames": 20,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 42,
+      "anchorY": 26,
+      "preDraw": true,
+      "rate": 16,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "aura_resistlight": {
+      "src": "assets/state-overlays/aura_resistlight.png",
+      "frames": 20,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 43,
+      "anchorY": 26,
+      "preDraw": true,
+      "rate": 16,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "aura_thorns_back": {
+      "src": "assets/state-overlays/aura_thorns_back.png",
+      "frames": 18,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 46,
+      "anchorY": 27,
+      "preDraw": true,
+      "rate": 16,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "aura_thorns_front": {
+      "src": "assets/state-overlays/aura_thorns_front.png",
+      "frames": 18,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 47,
+      "anchorY": 8,
+      "preDraw": false,
+      "rate": 16,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "battlecommand": {
+      "src": "assets/state-overlays/battlecommand.png",
+      "frames": 20,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 44,
+      "anchorY": 34,
+      "preDraw": false,
+      "rate": 8,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "battleorders": {
+      "src": "assets/state-overlays/battleorders.png",
+      "frames": 20,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 46,
+      "anchorY": 33,
+      "preDraw": false,
+      "rate": 8,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "blessedaimback": {
+      "src": "assets/state-overlays/blessedaimback.png",
+      "frames": 29,
+      "directions": 1,
+      "cell": 64,
+      "anchorX": 29,
+      "anchorY": 21,
+      "preDraw": true,
+      "rate": 8,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "blessedaimfront": {
+      "src": "assets/state-overlays/blessedaimfront.png",
+      "frames": 29,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 41,
+      "anchorY": 7,
+      "preDraw": false,
+      "rate": 8,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "bonearmor_back": {
+      "src": "assets/state-overlays/bonearmor_back.png",
+      "frames": 24,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 53,
+      "anchorY": 65,
+      "preDraw": true,
+      "rate": 16,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "bonearmor_front": {
+      "src": "assets/state-overlays/bonearmor_front.png",
+      "frames": 24,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 53,
+      "anchorY": 65,
+      "preDraw": false,
+      "rate": 16,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "chillarmor": {
+      "src": "assets/state-overlays/chillarmor.png",
+      "frames": 24,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 38,
+      "anchorY": 109,
+      "preDraw": false,
+      "rate": 16,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "cleansingback": {
+      "src": "assets/state-overlays/cleansingback.png",
+      "frames": 16,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 55,
+      "anchorY": 32,
+      "preDraw": true,
+      "rate": 8,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "cleansingfront": {
+      "src": "assets/state-overlays/cleansingfront.png",
+      "frames": 16,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 45,
+      "anchorY": 13,
+      "preDraw": false,
+      "rate": 8,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "concentrationback": {
+      "src": "assets/state-overlays/concentrationback.png",
+      "frames": 30,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 62,
+      "anchorY": 34,
+      "preDraw": true,
+      "rate": 3,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "concentrationfront": {
+      "src": "assets/state-overlays/concentrationfront.png",
+      "frames": 30,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 60,
+      "anchorY": 14,
+      "preDraw": false,
+      "rate": 3,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "conversionaura": {
+      "src": "assets/state-overlays/conversionaura.png",
+      "frames": 10,
+      "directions": 1,
+      "cell": 64,
+      "anchorX": 25,
+      "anchorY": 83,
+      "preDraw": false,
+      "rate": 8,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "convictionback": {
+      "src": "assets/state-overlays/convictionback.png",
+      "frames": 21,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 56,
+      "anchorY": 28,
+      "preDraw": true,
+      "rate": 6,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "cyclonearmor1front": {
+      "src": "assets/state-overlays/cyclonearmor1front.png",
+      "frames": 11,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 37,
+      "anchorY": 61,
+      "preDraw": false,
+      "rate": 16,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "cyclonearmor2front": {
+      "src": "assets/state-overlays/cyclonearmor2front.png",
+      "frames": 11,
+      "directions": 1,
+      "cell": 64,
+      "anchorX": 31,
+      "anchorY": 58,
+      "preDraw": false,
+      "rate": 16,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "cyclonearmor3front": {
+      "src": "assets/state-overlays/cyclonearmor3front.png",
+      "frames": 11,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 35,
+      "anchorY": 43,
+      "preDraw": false,
+      "rate": 16,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "energyshield": {
+      "src": "assets/state-overlays/energyshield.png",
+      "frames": 8,
+      "directions": 1,
+      "cell": 32,
+      "anchorX": 13,
+      "anchorY": 96,
+      "preDraw": false,
+      "rate": 8,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 5,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "fade": {
+      "src": "assets/state-overlays/fade.png",
+      "frames": 15,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 34,
+      "anchorY": 22,
+      "preDraw": true,
+      "rate": 16,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "fanaticismback": {
+      "src": "assets/state-overlays/fanaticismback.png",
+      "frames": 30,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 62,
+      "anchorY": 34,
+      "preDraw": true,
+      "rate": 6,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "fanaticismfront": {
+      "src": "assets/state-overlays/fanaticismfront.png",
+      "frames": 30,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 60,
+      "anchorY": 14,
+      "preDraw": false,
+      "rate": 6,
+      "offsetX": 0,
+      "offsetY": -1,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "frozenarmor": {
+      "src": "assets/state-overlays/frozenarmor.png",
+      "frames": 24,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 38,
+      "anchorY": 109,
+      "preDraw": false,
+      "rate": 16,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "holyfreeze": {
+      "src": "assets/state-overlays/holyfreeze.png",
+      "frames": 15,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 59,
+      "anchorY": 52,
+      "preDraw": true,
+      "rate": 8,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "holyshockback": {
+      "src": "assets/state-overlays/holyshockback.png",
+      "frames": 14,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 37,
+      "anchorY": 21,
+      "preDraw": true,
+      "rate": 16,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "holyshockfront": {
+      "src": "assets/state-overlays/holyshockfront.png",
+      "frames": 14,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 39,
+      "anchorY": 7,
+      "preDraw": false,
+      "rate": 16,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "meditationfront": {
+      "src": "assets/state-overlays/meditationfront.png",
+      "frames": 20,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 51,
+      "anchorY": 83,
+      "preDraw": false,
+      "rate": 16,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "quickness": {
+      "src": "assets/state-overlays/quickness.png",
+      "frames": 15,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 35,
+      "anchorY": 22,
+      "preDraw": true,
+      "rate": 16,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "redemptionback": {
+      "src": "assets/state-overlays/redemptionback.png",
+      "frames": 12,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 55,
+      "anchorY": 29,
+      "preDraw": true,
+      "rate": 16,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "sanctuaryback": {
+      "src": "assets/state-overlays/sanctuaryback.png",
+      "frames": 12,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 61,
+      "anchorY": 34,
+      "preDraw": true,
+      "rate": 16,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "sanctuaryfront": {
+      "src": "assets/state-overlays/sanctuaryfront.png",
+      "frames": 12,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 61,
+      "anchorY": 3,
+      "preDraw": true,
+      "rate": 16,
+      "offsetX": 0,
+      "offsetY": -1,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "shiverarmor": {
+      "src": "assets/state-overlays/shiverarmor.png",
+      "frames": 24,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 38,
+      "anchorY": 109,
+      "preDraw": false,
+      "rate": 16,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "shout": {
+      "src": "assets/state-overlays/shout.png",
+      "frames": 20,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 44,
+      "anchorY": 34,
+      "preDraw": false,
+      "rate": 8,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "staminaback": {
+      "src": "assets/state-overlays/staminaback.png",
+      "frames": 16,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 53,
+      "anchorY": 32,
+      "preDraw": true,
+      "rate": 8,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "staminafront": {
+      "src": "assets/state-overlays/staminafront.png",
+      "frames": 16,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 46,
+      "anchorY": 17,
+      "preDraw": false,
+      "rate": 8,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    },
+    "thunderstormback": {
+      "src": "assets/state-overlays/thunderstormback.png",
+      "frames": 19,
+      "directions": 1,
+      "cell": 128,
+      "anchorX": 43,
+      "anchorY": 23,
+      "preDraw": true,
+      "rate": 16,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trans": 3,
+      "heights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "loopWait": 0
+    }
+  },
+  "sources": {
+    "aura_defiance_back": {
+      "source": "data\\global\\overlays\\AuraDefianceBack.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "a7c12878f3131155a47ca757466c9b36a3688d081eb2c57af7aa153a95f1c01f",
+      "tableFrames": "15"
+    },
+    "aura_defiance_front": {
+      "source": "data\\global\\overlays\\AuraDefianceFront.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "84cd03e75d1c3d7705525cf0442b8fa5941f3efad22270b215f1eeac7da9b8dd",
+      "tableFrames": "15"
+    },
+    "aura_holyfire_back": {
+      "source": "data\\global\\overlays\\AuraHolyFireBack.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "68855c99daa6f17811756921061586b97bbaad7b6821aa815bd078611dd93e13",
+      "tableFrames": "12"
+    },
+    "aura_holyfire_front": {
+      "source": "data\\global\\overlays\\AuraHolyFireFront.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "bb4b79e3c43a775dcbb73d7d19310a411801ad142745826aa95b6ae5a155f597",
+      "tableFrames": "12"
+    },
+    "aura_might_back": {
+      "source": "data\\global\\overlays\\AuraMightBack.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "5d22eddbadbc92efda16b46a849098fd528c0cab5a55dcbeb53c3d32583b8508",
+      "tableFrames": "15"
+    },
+    "aura_might_front": {
+      "source": "data\\global\\overlays\\AuraMightFront.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "e91a09d5c367c7c9b640fd86b9f1d171918d9559f803c554cc9c60e3403bb8b0",
+      "tableFrames": "15"
+    },
+    "aura_prayer_back": {
+      "source": "data\\global\\overlays\\AuraPrayerBack.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "e9e13c2c2d8ca472de52b0c55aee7cce6636622ad5fab6163686fb66f4360c3e",
+      "tableFrames": "16"
+    },
+    "aura_prayer_front": {
+      "source": "data\\global\\overlays\\AuraPrayerFront.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "e07ab5dcac1510e6315763458e9c3949014fc686eecee12b56b4ed2bbd58ed89",
+      "tableFrames": "16"
+    },
+    "aura_resistall_back": {
+      "source": "data\\global\\overlays\\AuraResistAllBack.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "78a20fb0d37cc5474d2e4fdc659edc5c945bf943be1fbbd4b14c878b99b5a003",
+      "tableFrames": "20"
+    },
+    "aura_resistall_front": {
+      "source": "data\\global\\overlays\\AuraResistAllFront.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "d129668b6872a998656fab20b6b73ad8128505234403764340dc643daec968b2",
+      "tableFrames": "20"
+    },
+    "aura_resistcold": {
+      "source": "data\\global\\overlays\\AuraResistColdBack.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "962edb2d7033a3d43ed9fb5b60f4d6e8857f6d50a36e5d2e8e96ab9062f39848",
+      "tableFrames": "20"
+    },
+    "aura_resistfire": {
+      "source": "data\\global\\overlays\\AuraResistFireFront.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "831995abde0be8b9812485554332ccc9ab984117104a4d9e9231f064f805f62e",
+      "tableFrames": "20"
+    },
+    "aura_resistlight": {
+      "source": "data\\global\\overlays\\AuraResistLightningBack.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "eb3698f30318f16e78cf2f9103ba2889b26e192b12ace4f962abc02441dd6e53",
+      "tableFrames": "20"
+    },
+    "aura_thorns_back": {
+      "source": "data\\global\\overlays\\AuraThornsBack.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "83b8e61e1d100631485163f3ea48bea9c16495b1bdfb35992adf82daed3f85de",
+      "tableFrames": "18"
+    },
+    "aura_thorns_front": {
+      "source": "data\\global\\overlays\\AuraThornsFront.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "2c22b70545c144336176151031bf539b9b8c6219d851fc4bfa3f3005c02f6a06",
+      "tableFrames": "18"
+    },
+    "battlecommand": {
+      "source": "data\\global\\overlays\\BattleCommand.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "04a0f13c7a86d88f6f1653b0f5275711dd008a09935fa982cb026a446b6652d2",
+      "tableFrames": "20"
+    },
+    "battleorders": {
+      "source": "data\\global\\overlays\\BattleOrders.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "c043f84f2a6a0176d570486521e6fd48440ff5d51133d6d4520f2e81b25760eb",
+      "tableFrames": "20"
+    },
+    "blessedaimback": {
+      "source": "data\\global\\overlays\\BlessedAim_back.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "efc9cf95e02588aeead80d46c696257f0402bcde0632c0ab26e7a950c76b0ef1",
+      "tableFrames": "10"
+    },
+    "blessedaimfront": {
+      "source": "data\\global\\overlays\\BlessedAim_front.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "ab849aa09ac2d899c3d0654219aa5d2d96df6dc044cbe277b6b38776d7c214e3",
+      "tableFrames": "10"
+    },
+    "bonearmor_back": {
+      "source": "data\\global\\overlays\\BoneShieldBack.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "7bfd0f1a95e5776b0e75cf323a31f9b2f750cf423d2f1af8ec610944f2ab3acb",
+      "tableFrames": "24"
+    },
+    "bonearmor_front": {
+      "source": "data\\global\\overlays\\BoneShieldFront.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "3ce03677e9d66508ab4bf535d3ed54f5b433b7704a0b59283c386b9a9d5f9690",
+      "tableFrames": "24"
+    },
+    "chillarmor": {
+      "source": "data\\global\\overlays\\FrozenArmor.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "c7d3d5de46ab3fc906b3f83aeef82bf17fdcf1a367760b2190f5afed4fea89e2",
+      "tableFrames": "24"
+    },
+    "cleansingback": {
+      "source": "data\\global\\overlays\\Cleansing_back.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "41afcfe24eb03ec52bcdcb24d5a099171e0eced04e53d4fcb80439c1f1097dc1",
+      "tableFrames": "16"
+    },
+    "cleansingfront": {
+      "source": "data\\global\\overlays\\Cleansing_front.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "8537b9c9c32da049f2f5bcea27f21ee8818441baf4c38ca1a03c1f7e8f71b875",
+      "tableFrames": "16"
+    },
+    "concentrationback": {
+      "source": "data\\global\\overlays\\Concentration_back.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "e5183bf9d2711d629de4e1dee476bc98e7b759e337ee62c24f2b500e861cf900",
+      "tableFrames": "10"
+    },
+    "concentrationfront": {
+      "source": "data\\global\\overlays\\Concentration_front.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "2d294209296ce3f522550b6beaee69ea98ac4b7d39838788f9f7c8d3e8fb1da8",
+      "tableFrames": "10"
+    },
+    "conversionaura": {
+      "source": "data\\global\\overlays\\Conversion.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "7059876b2c7539bee77ba81942c953e6cb3beaea75bd8e8176bc23914e3d6074",
+      "tableFrames": "10"
+    },
+    "convictionback": {
+      "source": "data\\global\\overlays\\Conviction.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "12f50681b3646961ec67f19cabe8c918059bb73896c66a182cfab43144c99704",
+      "tableFrames": "21"
+    },
+    "cyclonearmor1front": {
+      "source": "data\\global\\overlays\\Expansion\\CycloneArmorAFront.dcc",
+      "archive": "d2exp.mpq",
+      "sha256": "f1aef7157646dd835727a3efea70ce115e74f4a0497be4610b73ff5dad5c47e3",
+      "tableFrames": "11"
+    },
+    "cyclonearmor2front": {
+      "source": "data\\global\\overlays\\Expansion\\CycloneArmorBFront.dcc",
+      "archive": "d2exp.mpq",
+      "sha256": "d48a05d0dd399b58c66ed31ddfa0e9d0ef715cd83ea52243ef65edff2ff52dff",
+      "tableFrames": "11"
+    },
+    "cyclonearmor3front": {
+      "source": "data\\global\\overlays\\Expansion\\CycloneArmorCFront.dcc",
+      "archive": "d2exp.mpq",
+      "sha256": "d87e88e572ea23145930fe0633253cef0a46ed758fc2e1ce0959c7089a3d432a",
+      "tableFrames": "11"
+    },
+    "energyshield": {
+      "source": "data\\global\\overlays\\ManaShieldBall.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "0843f0a1d7a530ab6ced6c63ff74349545eae422e618eb402204b48c51f3e9c5",
+      "tableFrames": "8"
+    },
+    "fade": {
+      "source": "data\\global\\overlays\\expansion\\fade.dcc",
+      "archive": "d2exp.mpq",
+      "sha256": "913a1b995a823f6e53ce6575c698c57b3d81493eae58bf282fdf8d2aa73e406c",
+      "tableFrames": "20"
+    },
+    "fanaticismback": {
+      "source": "data\\global\\overlays\\Fanatacism_Back.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "f9d7600ffb29f3b976b3d3e10794cea518d4f0eb57882a9b5947a255cffc96a7",
+      "tableFrames": "30"
+    },
+    "fanaticismfront": {
+      "source": "data\\global\\overlays\\Fanatacism_Front.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "ea2cf9e1594d57baf4f7569709afc4f6f4c0d10d75fcaea8307e7c827f3ad4c7",
+      "tableFrames": "30"
+    },
+    "frozenarmor": {
+      "source": "data\\global\\overlays\\FrozenArmor.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "c7d3d5de46ab3fc906b3f83aeef82bf17fdcf1a367760b2190f5afed4fea89e2",
+      "tableFrames": "24"
+    },
+    "holyfreeze": {
+      "source": "data\\global\\overlays\\HolyFreeze.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "26003dbc13842e58deac733e1b0d0d36eb34da52b659f5bec931c3e52d3f49e6",
+      "tableFrames": "15"
+    },
+    "holyshockback": {
+      "source": "data\\global\\overlays\\HolyShock_back.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "3628afd26b553e9991a19d37f149554553830336c3535f24a9d3b366e65ba9a0",
+      "tableFrames": "14"
+    },
+    "holyshockfront": {
+      "source": "data\\global\\overlays\\HolyShock_front.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "d1a8f0c8a57273f294bfeb85ead0d4dce76321e502cd309fe5833a63d42f4b88",
+      "tableFrames": "14"
+    },
+    "meditationfront": {
+      "source": "data\\global\\overlays\\Meditation.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "5af88bb9e77a55634939080889959adf19f13d738f483f04a92935b1a5105d77",
+      "tableFrames": "13"
+    },
+    "quickness": {
+      "source": "data\\global\\overlays\\expansion\\quickness.dcc",
+      "archive": "d2exp.mpq",
+      "sha256": "9c7fcd2dec3fef388f9a53ecf7e8294046ccc286933d5131119c95e7bf836049",
+      "tableFrames": "9"
+    },
+    "redemptionback": {
+      "source": "data\\global\\overlays\\Redemption.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "c9ad6320e593afdfa565c6dfdb4aa4d3df1bbdd21ebce6ebe99341d74e92bbf5",
+      "tableFrames": "12"
+    },
+    "sanctuaryback": {
+      "source": "data\\global\\overlays\\SanctuaryAura_Back.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "136e2f94795ed1492a69f3a2d1d6e4ce888b6f6ffb1caf8a938f87a7e00d17e0",
+      "tableFrames": "12"
+    },
+    "sanctuaryfront": {
+      "source": "data\\global\\overlays\\SanctuaryAura_Front.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "bada3dc9bfa7d442cb16a637baa9c25f26e49bb11d2832e763ac5dab5124628d",
+      "tableFrames": "12"
+    },
+    "shiverarmor": {
+      "source": "data\\global\\overlays\\FrozenArmor.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "c7d3d5de46ab3fc906b3f83aeef82bf17fdcf1a367760b2190f5afed4fea89e2",
+      "tableFrames": "24"
+    },
+    "shout": {
+      "source": "data\\global\\overlays\\Shout.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "f4fab93e1616da6b2528cfed6830466633fafa0c6c62e2b7c0a73478ed9971b5",
+      "tableFrames": "20"
+    },
+    "staminaback": {
+      "source": "data\\global\\overlays\\Stamina_back.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "6c56729a3962f3c2ab7a1f98467701c2d4c246d304397dc0fe7e794bebbdcc0b",
+      "tableFrames": "16"
+    },
+    "staminafront": {
+      "source": "data\\global\\overlays\\Stamina_front.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "62b165bf6c0631b76341b72bb2cfedc13077b52a3a7d66be5ca946e156a723bf",
+      "tableFrames": "16"
+    },
+    "thunderstormback": {
+      "source": "data\\global\\overlays\\ThunderstormCast_operate.dcc",
+      "archive": "d2data.mpq",
+      "sha256": "ace20513258bd41316f1c4a8816ee729143a3ecfcc8b9904b1073256271311ae",
+      "tableFrames": "19"
+    }
+  }
+}

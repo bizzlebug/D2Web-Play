@@ -1,0 +1,499 @@
+[
+  {
+    "archive": "D2EXP.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\charactercreationscreenEXP.dc6",
+    "output": "creation.dc6",
+    "bytes": 488892,
+    "sha256": "59483a806d84f86fc8f79371d50b5ae58eedb36ce076e54643712b361f098e00"
+  },
+  {
+    "archive": "D2EXP.MPQ",
+    "member": "data\\global\\ui\\CharSelect\\characterselectscreenEXP.dc6",
+    "output": "saved.dc6",
+    "bytes": 488892,
+    "sha256": "1fbb24794ee600d7c7ce1dc11e0bcf6efc0b6a1d282d2b527cb494383abbd408"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\palette\\fechar\\pal.dat",
+    "output": "fechar.pal",
+    "bytes": 768,
+    "sha256": "98a41c07b40e742483edfb6174c2e238382512d015286d272429c5f71e63c0be"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\palette\\units\\pal.dat",
+    "output": "units.pal",
+    "bytes": 768,
+    "sha256": "03bad2cfac7b2549c901d0d3f9d2b2f7a692b3e220b1a6a595ca93e51f6217ef"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\amazon\\AMBW.DC6",
+    "output": "amazon-bw.dc6",
+    "bytes": 272811,
+    "sha256": "29257cd165b142e85e911a3a5d2cf20bafe961df2fa5c54dece57bf68e4e9637"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\amazon\\AMFW.DC6",
+    "output": "amazon-fw.dc6",
+    "bytes": 554122,
+    "sha256": "a255a6c8021ea64f6211a9597ab9a6b139e2d5e4f31c242e2239194b8200402d"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\amazon\\AMNU1.DC6",
+    "output": "amazon-nu1.dc6",
+    "bytes": 221088,
+    "sha256": "24e1c75ed73732297cb2ecacc5b1ae86c21a445eb481974eef43e1c8cfb9b386"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\amazon\\AMNU2.DC6",
+    "output": "amazon-nu2.dc6",
+    "bytes": 221088,
+    "sha256": "4ef59d3c917762e1e5f9eb2e056c321ca2c1cb057341aaee90a72b93b9c12c64"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\amazon\\AMNU3.DC6",
+    "output": "amazon-nu3.dc6",
+    "bytes": 190803,
+    "sha256": "3284e53db1396d085815092f2c6389ca7b751f02719a4685393c00c9b180e185"
+  },
+  {
+    "archive": "D2EXP.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\assassin\\ASBW.DC6",
+    "output": "assassin-bw.dc6",
+    "bytes": 332729,
+    "sha256": "e3af70d4e832aeb0e23392942740d6e95b6ae0ccf8349c034254d97e70b68f7a"
+  },
+  {
+    "archive": "D2EXP.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\assassin\\ASFW.DC6",
+    "output": "assassin-fw.dc6",
+    "bytes": 635015,
+    "sha256": "d30fc9334560a111b2263dd890f1daa6d0f384802067774391808803b2030156"
+  },
+  {
+    "archive": "D2EXP.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\assassin\\ASNU1.DC6",
+    "output": "assassin-nu1.dc6",
+    "bytes": 188534,
+    "sha256": "28f3c4cec1ac8dc393c25c6fee7b1b9113ca9b5d22ed5a6450f9257ff6dc2a08"
+  },
+  {
+    "archive": "D2EXP.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\assassin\\ASNU2.DC6",
+    "output": "assassin-nu2.dc6",
+    "bytes": 188534,
+    "sha256": "fa2fc0528b8fb2c8973675ff206439eb6d360a19b629b250fed2d919f7c84bba"
+  },
+  {
+    "archive": "D2EXP.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\assassin\\ASNU3.DC6",
+    "output": "assassin-nu3.dc6",
+    "bytes": 230143,
+    "sha256": "7d4135fd91a0e4184623946f2e33358205a0791136b9525b5b2794df5b0f409e"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\necromancer\\NEBW.DC6",
+    "output": "necromancer-bw.dc6",
+    "bytes": 269620,
+    "sha256": "45cfe7d357887c348c2a47db2a8972fbe780b8dd5281507c7d5d31fbdf84ed98"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\necromancer\\NEFW.DC6",
+    "output": "necromancer-fw.dc6",
+    "bytes": 376970,
+    "sha256": "d9b59b107eef60d011e9ad797df28481a312b6acb13f36d10776218159f6a303"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\necromancer\\NENU1.DC6",
+    "output": "necromancer-nu1.dc6",
+    "bytes": 85399,
+    "sha256": "47fdca3edac101b41e98951d77c2a2f084a6a7c4f1c993668f41322c7f0d9ce6"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\necromancer\\NENU2.DC6",
+    "output": "necromancer-nu2.dc6",
+    "bytes": 85399,
+    "sha256": "f55a5461d852c70621df1a1b9a25faecd103a4b860a20626220362103a96add6"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\necromancer\\NENU3.DC6",
+    "output": "necromancer-nu3.dc6",
+    "bytes": 135022,
+    "sha256": "a87b23b65450990aaf643d71ce40ea3a45a5d94a2e5818a74921e01786832a03"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\barbarian\\BABW.DC6",
+    "output": "barbarian-bw.dc6",
+    "bytes": 198644,
+    "sha256": "261df780cd038373f4a6421fb0ae73d238f2453092c57246013aa52c29d24a73"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\barbarian\\BAFW.DC6",
+    "output": "barbarian-fw.dc6",
+    "bytes": 743956,
+    "sha256": "10fd5d06194c610acec69f97e7d3eab67f680eae0b42802f568077390ac5dfb4"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\barbarian\\BANU1.DC6",
+    "output": "barbarian-nu1.dc6",
+    "bytes": 161789,
+    "sha256": "df7d7083c159db32ad266f83dbd5f13bd6fb71a9fc2ab25e542d7829bd5c440e"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\barbarian\\BANU2.DC6",
+    "output": "barbarian-nu2.dc6",
+    "bytes": 161789,
+    "sha256": "1d762932991adffccc2662d4c222f420f801875555c2134527b235e2b30157d5"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\barbarian\\BANU3.DC6",
+    "output": "barbarian-nu3.dc6",
+    "bytes": 277985,
+    "sha256": "ad976a4b9b792319b0d6bd81d7fc16ff8664fc6407f403a7aa3d323c5d33e9ae"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\paladin\\PABW.DC6",
+    "output": "paladin-bw.dc6",
+    "bytes": 418979,
+    "sha256": "0f60a8249b5992b295d409ff0f7e6994e55031e35717fc7547c189f9f3b4fa87"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\paladin\\PAFW.DC6",
+    "output": "paladin-fw.dc6",
+    "bytes": 831959,
+    "sha256": "94ec997934192c7e996ce7144aaec4ad97f5479d752dd2f7cf74519f28e44ee5"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\paladin\\PANU1.DC6",
+    "output": "paladin-nu1.dc6",
+    "bytes": 231513,
+    "sha256": "e4e225d0099c41aa1e7fa968192500979ed2adcf73eb89987cb56607cb38bcbc"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\paladin\\PANU2.DC6",
+    "output": "paladin-nu2.dc6",
+    "bytes": 231513,
+    "sha256": "b1d0c7b2cfbcfe155513e0b41af2466e16dccfe7e1c20b6eac9b4ee4aa8b3745"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\paladin\\PANU3.DC6",
+    "output": "paladin-nu3.dc6",
+    "bytes": 98085,
+    "sha256": "49157dd4f63b8b0a9a01c346e3dd0859d608e9fa1c3bb200c10cca9a9ec96636"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\sorceress\\SOBW.DC6",
+    "output": "sorceress-bw.dc6",
+    "bytes": 238265,
+    "sha256": "7df143ce19f88fc65d91633f1e6dabc01a1e62758201b3f0af87f8f5f1b9908c"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\sorceress\\SOFW.DC6",
+    "output": "sorceress-fw.dc6",
+    "bytes": 413136,
+    "sha256": "e1f9ce6c4e94513f1f2e03854205ec788053457033614501e76ee522eb73f8de"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\sorceress\\SONU1.DC6",
+    "output": "sorceress-nu1.dc6",
+    "bytes": 210976,
+    "sha256": "c75e49c8c97fb7831cf7972d0a0ef46efea62833d7655be8b062abc013ebe3fa"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\sorceress\\SONU2.DC6",
+    "output": "sorceress-nu2.dc6",
+    "bytes": 210976,
+    "sha256": "b872bf8faafd8264aee9f987dfb05afba00db27a2feb78635ad7dfe564d22d45"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\sorceress\\SONU3.DC6",
+    "output": "sorceress-nu3.dc6",
+    "bytes": 114339,
+    "sha256": "329bfa23d94c491ca47ddde78a80274ce281c20bfbca6daa2546f42daade4900"
+  },
+  {
+    "archive": "D2EXP.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\druid\\DZBW.DC6",
+    "output": "druid-bw.dc6",
+    "bytes": 442125,
+    "sha256": "64688689f94ff214c25905509459562a70ed5c7d6ee2380830f5497caf573314"
+  },
+  {
+    "archive": "D2EXP.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\druid\\DZFW.DC6",
+    "output": "druid-fw.dc6",
+    "bytes": 1471451,
+    "sha256": "126354c2fd64a21c9f05aae72bc53dcf5fff8df11e270b64773afcad07d123b1"
+  },
+  {
+    "archive": "D2EXP.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\druid\\DZNU1.DC6",
+    "output": "druid-nu1.dc6",
+    "bytes": 192654,
+    "sha256": "102d719f0fe2f962a1e8652d86d2a2261c1f3d71223482d0b70bbb4c3e1360c9"
+  },
+  {
+    "archive": "D2EXP.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\druid\\DZNU2.DC6",
+    "output": "druid-nu2.dc6",
+    "bytes": 192654,
+    "sha256": "e8bd1c6113005d448aafe59df463c62b724cb9a8d405e32e531e820a59d10b94"
+  },
+  {
+    "archive": "D2EXP.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\druid\\DZNU3.DC6",
+    "output": "druid-nu3.dc6",
+    "bytes": 289269,
+    "sha256": "4b024b320f4f2c0b2fc82924dd7cec15f622cf430df47c0b2dee5f7f9799d240"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\barbarian\\BAFWs.DC6",
+    "output": "barbarian-fws.dc6",
+    "bytes": 96292,
+    "sha256": "fb66ce25c677051b0c0faf0f1b10b3bb19cea4c26208a7bbe98e37b164c5df73"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\necromancer\\NEFWs.DC6",
+    "output": "necromancer-fws.dc6",
+    "bytes": 465582,
+    "sha256": "f17f9326f079479d0c1c0fad4cbbff4cbca1a50992de7aebd8fea4aca859f79c"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\necromancer\\NEBWs.DC6",
+    "output": "necromancer-bws.dc6",
+    "bytes": 452460,
+    "sha256": "589c044b3884d9a0a8c6233ee50cccf202f485b06cae0e9af9c479b1eaef796f"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\necromancer\\NENU3s.DC6",
+    "output": "necromancer-nu3s.dc6",
+    "bytes": 356105,
+    "sha256": "2de0da4eabfc3a31f0fc3e11d45827dc0651873732abc56b90b45b0d15b0c415"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\sorceress\\SOFWs.DC6",
+    "output": "sorceress-fws.dc6",
+    "bytes": 29004,
+    "sha256": "f6b1cdb5ce420e526f6d254500bc763535fa06ffa687e58edc54292228b935f8"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\sorceress\\SOBWs.DC6",
+    "output": "sorceress-bws.dc6",
+    "bytes": 21067,
+    "sha256": "82d6ee6ed4c90061646274fed7740cd4283f464e268cd8c623f11f83d1124539"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\sorceress\\SONU3s.DC6",
+    "output": "sorceress-nu3s.dc6",
+    "bytes": 24822,
+    "sha256": "87c328492c52683e841e97366860d25d7994a11bdcc6fe9b71e5cf411303dad4"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\paladin\\PAFWs.DC6",
+    "output": "paladin-fws.dc6",
+    "bytes": 61123,
+    "sha256": "4e5eec0228c275e5cefd9798936bc4ff2d1553137c12e975f0ed7915c38bd183"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\fire.dc6",
+    "output": "fire.dc6",
+    "bytes": 163229,
+    "sha256": "aa579807238f2c9ecb83e9bbf4f01e16a3b685e80f82e533f773dca127992c70"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\textbox.dc6",
+    "output": "textbox.dc6",
+    "bytes": 4535,
+    "sha256": "b30d456f2e6f98d46825c7de650028f0113aee0362b13abc2598b6c6f0280d5c"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\FrontEnd\\clickbox.dc6",
+    "output": "clickbox.dc6",
+    "bytes": 620,
+    "sha256": "d8094280fe8fc7b0c74d4737f0069a9c4e6a4cf9d18a22583ae12dc58a03dd02"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\CharSelect\\charselectbox.dc6",
+    "output": "charselectbox.dc6",
+    "bytes": 2718,
+    "sha256": "2a42b16fecaabf075f772f1e66c7283166788268a7a61e91936d5ba79eba8b47"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\ui\\CharSelect\\charselectboxgrey.dc6",
+    "output": "charselectboxgrey.dc6",
+    "bytes": 2718,
+    "sha256": "3f1832c8f6ef098dd09b76a4eda5d8445ed1b6395aad20c2a9a3b8e7fa18c188"
+  },
+  {
+    "archive": "D2SFX.MPQ",
+    "member": "data\\global\\sfx\\Cursor\\intro\\amazon select.wav",
+    "output": "amazon-select.wav",
+    "bytes": 217632,
+    "sha256": "3e288aade23f4265a037819075740663ba84dfcd15b1de51b244e5ef8b50a880"
+  },
+  {
+    "archive": "D2SFX.MPQ",
+    "member": "data\\global\\sfx\\Cursor\\intro\\amazon deselect.wav",
+    "output": "amazon-deselect.wav",
+    "bytes": 119336,
+    "sha256": "6fc85910908453d824cfef7aadcdd177cb34b97b191a55060f5eff220a961da2"
+  },
+  {
+    "archive": "D2EXP.MPQ",
+    "member": "data\\global\\sfx\\Cursor\\intro\\assassin select.wav",
+    "output": "assassin-select.wav",
+    "bytes": 329084,
+    "sha256": "a346a6da9235643bcc5e6161f7bb99e7a758caecdd80193798cff957e7fe82c1"
+  },
+  {
+    "archive": "D2EXP.MPQ",
+    "member": "data\\global\\sfx\\Cursor\\intro\\assassin deselect.wav",
+    "output": "assassin-deselect.wav",
+    "bytes": 128808,
+    "sha256": "08186112b807c3162f35f1e65b7540fd7a3438fce87898c8f4052c68091418fb"
+  },
+  {
+    "archive": "D2SFX.MPQ",
+    "member": "data\\global\\sfx\\Cursor\\intro\\necromancer select.wav",
+    "output": "necromancer-select.wav",
+    "bytes": 384040,
+    "sha256": "36a3db5dc0c9f78a90c019c45ff01accdc53a1fcbe2598d87bf6c734f2dcc367"
+  },
+  {
+    "archive": "D2SFX.MPQ",
+    "member": "data\\global\\sfx\\Cursor\\intro\\necromancer deselect.wav",
+    "output": "necromancer-deselect.wav",
+    "bytes": 136744,
+    "sha256": "bfba69672386e4f980ba24045ebf6ababe8a0bdca4bd10d09522d466b32ad956"
+  },
+  {
+    "archive": "D2SFX.MPQ",
+    "member": "data\\global\\sfx\\Cursor\\intro\\barbarian select.wav",
+    "output": "barbarian-select.wav",
+    "bytes": 476208,
+    "sha256": "4a967c180c1f3125ebeff4fcb3a4454b2f613d71d22c570f9eeb4694ff33c42e"
+  },
+  {
+    "archive": "D2SFX.MPQ",
+    "member": "data\\global\\sfx\\Cursor\\intro\\barbarian deselect.wav",
+    "output": "barbarian-deselect.wav",
+    "bytes": 96808,
+    "sha256": "fc701271ceb51b62c49e1a7f5349923979d807de3562ed260edc7c2c382dd256"
+  },
+  {
+    "archive": "D2SFX.MPQ",
+    "member": "data\\global\\sfx\\Cursor\\intro\\paladin select.wav",
+    "output": "paladin-select.wav",
+    "bytes": 335912,
+    "sha256": "51c8cda90906e47064d572edd4e0d15081e547c8675726164fdb56c184b7e273"
+  },
+  {
+    "archive": "D2SFX.MPQ",
+    "member": "data\\global\\sfx\\Cursor\\intro\\paladin deselect.wav",
+    "output": "paladin-deselect.wav",
+    "bytes": 220680,
+    "sha256": "26c3f6c06d0b3379db97a7126ce5492bbef0d2ed30ac7ff6650c6c97a5af4b4d"
+  },
+  {
+    "archive": "D2SFX.MPQ",
+    "member": "data\\global\\sfx\\Cursor\\intro\\sorceress select.wav",
+    "output": "sorceress-select.wav",
+    "bytes": 593584,
+    "sha256": "5df83ff0d67472e4e1ffd0d4a0a688c094c1e78485471c01ad91cc0093072490"
+  },
+  {
+    "archive": "D2SFX.MPQ",
+    "member": "data\\global\\sfx\\Cursor\\intro\\sorceress deselect.wav",
+    "output": "sorceress-deselect.wav",
+    "bytes": 166440,
+    "sha256": "a529ee9d5897ff293b33a7d8feaa6029532f79f7b61c60051b87bac37c9cb7df"
+  },
+  {
+    "archive": "D2EXP.MPQ",
+    "member": "data\\global\\sfx\\Cursor\\intro\\druid select.wav",
+    "output": "druid-select.wav",
+    "bytes": 630828,
+    "sha256": "13db77e2964fe96c8b1f7affb8f19207df4d71e1983dfce043b85f94b2cb3477"
+  },
+  {
+    "archive": "D2EXP.MPQ",
+    "member": "data\\global\\sfx\\Cursor\\intro\\druid deselect.wav",
+    "output": "druid-deselect.wav",
+    "bytes": 164960,
+    "sha256": "0424d54181d1b243e09836c62f9a4c1cdc9632a96187c6861235090fa856a4d4"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\local\\lng\\eng\\string.tbl",
+    "output": "string.tbl",
+    "bytes": 390570,
+    "sha256": "d6b177f4d78ef3d3797d308da6ba8e38db6ebf6ca544990bcb5f7d16968946a4"
+  },
+  {
+    "archive": "D2EXP.MPQ",
+    "member": "data\\local\\lng\\eng\\expansionstring.tbl",
+    "output": "expansionstring.tbl",
+    "bytes": 173234,
+    "sha256": "eb532e9a52dc1c4c6b5d12e9ec8ba98be0066f995be7bb8207ca8ad49be9d428"
+  },
+  {
+    "archive": "Patch_D2.mpq",
+    "member": "data\\local\\lng\\eng\\patchstring.tbl",
+    "output": "patchstring.tbl",
+    "bytes": 53008,
+    "sha256": "9a7fe7625d9a63dea3786a69d0059aa67d76831d1618ff2cd842462a72412d49"
+  },
+  {
+    "archive": "D2EXP.MPQ",
+    "member": "data\\global\\ui\\CharSelect\\TallButtonBlank.dc6",
+    "output": "tallbutton.dc6",
+    "bytes": 20622,
+    "sha256": "40be6a410175280f2ce53090640a00fd41f57c40f16ab3753ae8a8bc6c38b2c8"
+  },
+  {
+    "archive": "D2DATA.MPQ",
+    "member": "data\\global\\palette\\sky\\pal.dat",
+    "output": "sky.pal",
+    "bytes": 768,
+    "sha256": "09962ed74b2794d18a2ea8661e9e9606500cb8539dc75e24106ece4dcb938b5a"
+  }
+]

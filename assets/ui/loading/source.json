@@ -1,0 +1,10 @@
+{
+  "source": "data/global/ui/Loading/loadingscreen.dc6",
+  "archive": "D2DATA.MPQ",
+  "sha256": "cd3af09f1ba6e3e1949774b8ef823483fbc1329982395ac045871186943d9999",
+  "palette": "data/global/palette/loading/pal.dat",
+  "paletteSha256": "eb1bd74371212a88ccea160d55f37013780d498410c9909f397a4fc8ffa04af0",
+  "frames": 10,
+  "width": 256,
+  "height": 256
+}

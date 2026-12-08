@@ -1,0 +1,7 @@
+const ORIGINAL_TOME_SPEECH={"id":"narrator_act1_q5_tome","audio":"audio/narrator_act1_q5_tome.wav","text":"...And so it came to pass that the \nCountess, who once bathed in the \nrejuvenating blood of a hundred \nvirgins, was buried alive... And her \ncastle in which so many cruel deeds \ntook place fell rapidly into ruin. Rising \nover the buried dungeons in that \ngod-forsaken wilderness, a solitary \ntower, like some monument to Evil, is \nall that remains.\n \nThe Countess' fortune was believed to \nbe divided among the clergy, although \nsome say that more remains unfound, \nstill buried alongside the rotting skulls \nthat bear mute witness to the \ninhumanity of the human creature.\n","speed":36,"duration":43.5875283446712,"volume":0.8235294117647058,"nativeQuestNumber":5,"questStage":"init","source":{"path":"data\\local\\sfx\\Act1\\Narrator\\Nar_act1_q5_questtome.wav","archive":"d2speech.mpq","sha256":"4374930abf7c5ab49175dbe4a307840e80126d919b05fa36b57e3189d967152a"},"textSource":{"key":"A1Q5InitQuestTome","archive":"d2data.mpq","sha256":"d6b177f4d78ef3d3797d308da6ba8e38db6ebf6ca544990bcb5f7d16968946a4"}};
+ORIGINAL_TOWN_DIALOGUE["Moldy Tome"]={intro:[ORIGINAL_TOME_SPEECH],quest:[ORIGINAL_TOME_SPEECH]};
+
+Object.assign(GAME_SOUNDS,{waypoint_open:{file:'waypoint_open',volume:.3,gap:200,channel:'effect'}});
+function readOriginalTome(object){
+ if(modal)closePanel();townSay('Moldy Tome','intro',true);if(townSpeech)townSpeech.anchor=object;
+}

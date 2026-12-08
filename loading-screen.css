@@ -1,0 +1,2 @@
+#original-loading{position:fixed;inset:0;z-index:10000;display:grid;place-items:center;background:#000;cursor:wait;touch-action:none}
+.original-loading-door{width:min(32vw,42.666667vh);aspect-ratio:1;background:transparent url('assets/ui/loading/door.png') 0 0/1000% 100% no-repeat;image-rendering:pixelated}

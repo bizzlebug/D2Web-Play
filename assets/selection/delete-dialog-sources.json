@@ -1,0 +1,42 @@
+[
+  {
+    "source": "data/global/ui/FrontEnd/PopUpOKCancel.dc6",
+    "archive": "D2DATA.MPQ",
+    "sha256": "15dab9dae46a853fab11d9979f72a1bf7c741121bb5d0b202c07f59e99b87bff",
+    "palette": "data/global/palette/fechar/pal.dat",
+    "frames": [
+      {
+        "width": 256,
+        "height": 176,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "width": 8,
+        "height": 176,
+        "x": 0,
+        "y": 0
+      }
+    ]
+  },
+  {
+    "source": "data/global/ui/FrontEnd/OkCancelButtonBlank.dc6",
+    "archive": "D2DATA.MPQ",
+    "sha256": "d98a3b299c51e55ce413fa43e3f4e678969cf4170bd4caad333bcefe1242ed88",
+    "palette": "data/global/palette/units/pal.dat",
+    "frames": [
+      {
+        "width": 96,
+        "height": 32,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "width": 96,
+        "height": 32,
+        "x": 0,
+        "y": 0
+      }
+    ]
+  }
+]

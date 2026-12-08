@@ -1,0 +1,2 @@
+Object.assign(ORIGINAL_ENEMY_META,{"a3-iron-wolf": {"idle": {"src": "assets/enemies/a3-iron-wolf-idle.png", "frames": 19, "directions": 8, "cell": 128, "anchorX": 31, "anchorY": 65}, "walk": {"src": "assets/enemies/a3-iron-wolf-walk.png", "frames": 12, "directions": 8, "cell": 128, "anchorX": 49, "anchorY": 65}, "attack": {"src": "assets/enemies/a3-iron-wolf-attack.png", "frames": 15, "directions": 8, "cell": 256, "anchorX": 88, "anchorY": 75}}});
+Object.assign(ORIGINAL_ENEMY_NAMES,{"Iron Wolf": "a3-iron-wolf"});

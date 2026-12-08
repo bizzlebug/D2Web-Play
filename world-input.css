@@ -1,0 +1,14 @@
+/* HUD decoration passes through; actual menus and controls remain interactive. */
+#ui{pointer-events:none}
+.original-title,.selection-stage,.panel,.skill-picker,.modal{pointer-events:auto}
+#ui button,#ui input,#ui select,#ui textarea{pointer-events:auto}
+#world{touch-action:none}
+
+html,body,button,input,select,textarea,canvas,#ui *{cursor:url('assets/ui/cursor/protate-0.png') 1 3,default}
+
+html.original-cursor-ready,html.original-cursor-ready *{cursor:none!important}
+#original-game-cursor{position:fixed;left:0;top:0;z-index:2147483647;pointer-events:none!important;image-rendering:pixelated;max-width:none;user-select:none;will-change:transform}#original-game-cursor[hidden]{display:none}
+.modal.player-death-screen{background:transparent;display:grid;place-items:center;pointer-events:auto}
+.player-death-screen [role=dialog]{display:flex;flex-direction:column;align-items:center;gap:6px;max-width:96vw}
+.player-death-screen img{display:block;max-width:100%;height:auto;image-rendering:pixelated}
+.player-death-screen button{background:transparent;border:0;padding:0;max-width:100%;box-shadow:none}
